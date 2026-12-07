@@ -1665,6 +1665,24 @@
 
   /* studio photos only exist for the black garments */
   .viewer.gallery-off .gal-arrow, .viewer.gallery-off .gal-dots { opacity: 0; visibility: hidden; pointer-events: none; }
+
+  /* SHOP ALL: every design with its price, near the top */
+  .shop-all { padding: 4.5rem 3rem 3.5rem; background: var(--black, #0e0c0a); }
+  .shop-all h2 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--cream, #f2ead8); margin: .3rem 0 1.6rem; }
+  .shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .shop-card { display: block; text-decoration: none; color: inherit; background: rgba(255,255,255,.03); border: 1px solid rgba(184,137,42,.18); }
+  .shop-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #e9e6e0; }
+  .shop-card .sc-body { padding: .8rem .9rem 1rem; display: flex; justify-content: space-between; gap: .6rem; align-items: baseline; }
+  .shop-card .sc-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .95rem; color: var(--cream, #f2ead8); }
+  .shop-card .sc-price { color: var(--gold, #b8892a); font-weight: 600; white-space: nowrap; }
+  .shop-card:hover { border-color: var(--gold, #b8892a); }
+  .shop-card:focus-visible { outline: 2px solid var(--gold, #b8892a); outline-offset: 3px; }
+  @media (max-width: 760px) {
+    .shop-all { padding: 3rem 1.1rem 2.5rem; }
+    .shop-grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+    .shop-card .sc-body { flex-direction: column; gap: .2rem; padding: .6rem .7rem .8rem; }
+    .shop-card .sc-name { font-size: .85rem; }
+  }
 </style>
 <!-- Meta Pixel (dataset 1405018345108982, Chosen Clothing Ads) -->
 <script>
@@ -1687,11 +1705,9 @@ fbq('track', 'PageView');
   <ul class="nav-links">
     <li><a href="#collection">Shop</a></li>
     <li><a href="#about">Our Mission</a></li>
-    <li><a href="#custom-design">Custom Design</a></li>
-    <li><a href="#king-jesus-collection">Collections</a></li>
-    <li><a href="#signup">Join Us</a></li>
+    <li><a href="#shop">All Designs</a></li>
   </ul>
-  <a href="#collection" class="nav-cart">Shop Now</a>
+  <a href="#shop" class="nav-cart">Shop Now</a>
 </nav>
 
 <!-- HERO -->
@@ -1708,7 +1724,7 @@ fbq('track', 'PageView');
       <cite>— 1 Peter 2:9</cite>
     </blockquote>
     <div class="hero-ctas">
-      <a href="#collection" class="btn-primary">Shop the Collection</a>
+      <a href="#shop" class="btn-primary">Shop the Collection</a>
       <a href="#about" class="btn-outline">Our Story</a>
     </div>
   </div>
@@ -1729,6 +1745,13 @@ fbq('track', 'PageView');
         </div>
       </div>
   </div>
+</section>
+
+<!-- SHOP ALL (filled in from the product sections below) -->
+<section class="shop-all" id="shop" aria-labelledby="shop-title">
+  <p class="section-eyebrow">Shop</p>
+  <h2 id="shop-title">Every design</h2>
+  <div class="shop-grid" id="shop-grid"></div>
 </section>
 
 <!-- MARQUEE -->
@@ -1782,8 +1805,8 @@ fbq('track', 'PageView');
         <div class="gal-window">
           <div class="viewer-stage" tabindex="0" role="group" aria-label="Psalm 23:4 Tee in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="psalm-tee-front" src="psalm-tee-black-front.jpg" alt="Psalm 23:4 Tee in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="psalm-tee-back" src="psalm-tee-black-back.jpg" alt="Psalm 23:4 Tee in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="psalm-tee-front" src="psalm-tee-black-front.jpg" alt="Psalm 23:4 Tee in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="psalm-tee-back" src="psalm-tee-black-back.jpg" alt="Psalm 23:4 Tee in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -1810,8 +1833,8 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#e3a873" aria-label="Apricot" aria-pressed="false" data-color="Apricot" data-front="psalm-tee-apricot-front.jpg" data-back="psalm-tee-apricot-back.jpg" data-link="https://buy.stripe.com/14AaEXapZfL13r52Io6EU09"></button>
           <span class="swatch-name" id="psalm-tee-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/4gM8wPgOngP5e5JciY6EU06" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="psalm-tee-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/4gM8wPgOngP5e5JciY6EU06" class="buy-now-btn buy-lg" id="psalm-tee-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
@@ -1821,8 +1844,8 @@ fbq('track', 'PageView');
         <div class="gal-window">
           <div class="viewer-stage" tabindex="0" role="group" aria-label="Psalm 23:4 Hoodie in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="psalm-hoodie-front" src="psalm-hoodie-black-front.jpg" alt="Psalm 23:4 Hoodie in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="psalm-hoodie-back" src="psalm-hoodie-black-back.jpg" alt="Psalm 23:4 Hoodie in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="psalm-hoodie-front" src="psalm-hoodie-black-front.jpg" alt="Psalm 23:4 Hoodie in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="psalm-hoodie-back" src="psalm-hoodie-black-back.jpg" alt="Psalm 23:4 Hoodie in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -1849,8 +1872,8 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#3b5a80" aria-label="Jeans Blue" aria-pressed="false" data-color="Jeans Blue" data-front="psalm-hoodie-blue-front.jpg" data-back="psalm-hoodie-blue-back.jpg" data-link="https://buy.stripe.com/9B6eVddCb56n2n12Io6EU0d"></button>
           <span class="swatch-name" id="psalm-hoodie-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/00w3cv55FaqH6Dh5UA6EU0a" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="psalm-hoodie-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/00w3cv55FaqH6Dh5UA6EU0a" class="buy-now-btn buy-lg" id="psalm-hoodie-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
@@ -1875,8 +1898,8 @@ fbq('track', 'PageView');
         <div class="gal-window">
           <div class="viewer-stage" tabindex="0" role="group" aria-label="Fishers of Men Tee in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="fom-tee-front" src="fom-tee-black-front.jpg" alt="Fishers of Men Tee in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="fom-tee-back" src="fom-tee-black-back.jpg" alt="Fishers of Men Tee in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="fom-tee-front" src="fom-tee-black-front.jpg" alt="Fishers of Men Tee in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="fom-tee-back" src="fom-tee-black-back.jpg" alt="Fishers of Men Tee in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -1903,8 +1926,8 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#7ec8e3" aria-label="Sky Blue" aria-pressed="false" data-color="Sky Blue" data-front="fom-tee-blue-front.jpg" data-back="fom-tee-blue-back.jpg" data-link="https://buy.stripe.com/eVq6oHcy756n4v96YE6EU0h"></button>
           <span class="swatch-name" id="fom-tee-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/00wfZh2Xx2Yf8LpaaQ6EU0e" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="fom-tee-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/00wfZh2Xx2Yf8LpaaQ6EU0e" class="buy-now-btn buy-lg" id="fom-tee-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
@@ -1918,12 +1941,12 @@ fbq('track', 'PageView');
     <span class="shop-rule"></span>
   </header>
   
-    <article class="showcase" data-product="king-jesus" data-name="King Jesus Tee">
+    <article class="showcase" data-product="king-jesus" data-card="front" data-name="King Jesus Tee">
       <div class="viewer" data-viewer data-entrance="scroll">
         <div class="viewer-stage" tabindex="0" role="group" aria-label="King Jesus Tee in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="king-jesus-front" src="king-jesus-black-front.jpg" alt="King Jesus Tee in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="king-jesus-back" src="king-jesus-black-back.jpg" alt="King Jesus Tee in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="king-jesus-front" src="king-jesus-black-front.jpg" alt="King Jesus Tee in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="king-jesus-back" src="king-jesus-black-back.jpg" alt="King Jesus Tee in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -1944,8 +1967,8 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#5c4435" aria-label="Coffee" aria-pressed="false" data-color="Coffee" data-front="king-jesus-coffee-front.jpg" data-back="king-jesus-coffee-back.jpg" data-link="https://buy.stripe.com/bJe9ATcy76ar2n15UA6EU0k"></button>
           <span class="swatch-name" id="king-jesus-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/aFa4gzapZaqH0eT6YE6EU0i" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="king-jesus-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/aFa4gzapZaqH0eT6YE6EU0i" class="buy-now-btn buy-lg" id="king-jesus-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
@@ -1964,8 +1987,8 @@ fbq('track', 'PageView');
         <div class="gal-window">
           <div class="viewer-stage" tabindex="0" role="group" aria-label="Child of God Tee in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="child-of-god-front" src="cog-black-front.jpg" alt="Child of God Tee in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="child-of-god-back" src="cog-black-back.jpg" alt="Child of God Tee in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="child-of-god-front" src="cog-black-front.jpg" alt="Child of God Tee in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="child-of-god-back" src="cog-black-back.jpg" alt="Child of God Tee in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -1993,8 +2016,8 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#333547" aria-label="Navy" aria-pressed="false" data-color="Navy" data-front="cog-navy-front.jpg" data-back="cog-navy-back.jpg" data-link="https://buy.stripe.com/dRmdR9fKjdCT7Hl4Qw6EU0u"></button>
           <span class="swatch-name" id="child-of-god-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/bJe14nbu342jaTxdn26EU0q" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="child-of-god-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/bJe14nbu342jaTxdn26EU0q" class="buy-now-btn buy-lg" id="child-of-god-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
@@ -2013,8 +2036,8 @@ fbq('track', 'PageView');
         <div class="gal-window">
           <div class="viewer-stage" tabindex="0" role="group" aria-label="Ask Me About The Bible Tee in Black, interactive view. Drag to spin, or press Enter to flip.">
           <div class="viewer-obj">
-            <div class="vface vfront"><img id="amatb-front" src="amatb-black-front.jpg" alt="Ask Me About The Bible Tee in Black, front" draggable="false"></div>
-            <div class="vface vback"><img id="amatb-back" src="amatb-black-back.jpg" alt="Ask Me About The Bible Tee in Black, back" draggable="false"></div>
+            <div class="vface vfront"><img id="amatb-front" src="amatb-black-front.jpg" alt="Ask Me About The Bible Tee in Black, front" loading="lazy" decoding="async" draggable="false"></div>
+            <div class="vface vback"><img id="amatb-back" src="amatb-black-back.jpg" alt="Ask Me About The Bible Tee in Black, back" loading="lazy" decoding="async" draggable="false"></div>
             <i class="vedge vl"></i><i class="vedge vr"></i><i class="vedge vt"></i><i class="vedge vb"></i>
           </div>
           <div class="viewer-floor"></div>
@@ -2042,463 +2065,19 @@ fbq('track', 'PageView');
             <button type="button" class="color-dot" style="--dot:#333547" aria-label="Navy" aria-pressed="false" data-color="Navy" data-front="amatb-navy-front.jpg" data-back="amatb-navy-back.jpg" data-link="https://buy.stripe.com/aFacN5apZ1Ub9Pt82I6EU0p"></button>
           <span class="swatch-name" id="amatb-color" aria-live="polite">Black</span>
         </div>
-        <div><a href="https://buy.stripe.com/8x2aEX55F0Q71iX82I6EU0l" target="_blank" rel="noopener" class="buy-now-btn buy-lg" id="amatb-buy">Buy now</a></div>
-        <p class="showcase-note">Secure checkout with Stripe.</p>
+        <div><a href="https://buy.stripe.com/8x2aEX55F0Q71iX82I6EU0l" class="buy-now-btn buy-lg" id="amatb-buy">Buy now</a></div>
+        <p class="showcase-note">Sizes S&ndash;2XL, picked at checkout &middot; Printed to order just for you &middot; Secure checkout with Stripe</p>
       </div>
     </article>
 
 </section>
 
-<!-- ═══════════════════════════════════════════
-     AI CUSTOM DESIGN STUDIO
-════════════════════════════════════════════ -->
-<section id="custom-design" style="background:#0E0C0A; padding:7rem 3rem; border-top:1px solid rgba(184,137,42,0.2); border-bottom:1px solid rgba(184,137,42,0.2); position:relative; overflow:hidden;">
-
-  <!-- Coming Soon Overlay -->
-  <div style="position:absolute;inset:0;background:rgba(14,12,10,0.82);z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;backdrop-filter:blur(3px);">
-    <div style="border:1px solid rgba(184,137,42,0.4);padding:.4rem 1.25rem;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);">Coming Soon</div>
-    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:var(--stone-light);">AI Design Studio launching shortly</p>
-    <p style="font-family:'Barlow',sans-serif;font-size:.85rem;color:var(--stone);max-width:300px;text-align:center;line-height:1.75;">Type your verse, pick your style, and our AI will design your custom tee — coming very soon.</p>
-  </div>
-  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 100%,rgba(184,137,42,0.07) 0%,transparent 70%);pointer-events:none;"></div>
-
-  <!-- Header -->
-  <div style="text-align:center; margin-bottom:3.5rem; position:relative; z-index:2;">
-    <p style="font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem;">AI-Powered</p>
-    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;color:var(--warm-white);margin-bottom:.75rem;">Design Your Own Tee</h2>
-    <p style="color:var(--stone);font-size:.95rem;max-width:540px;margin:0 auto;line-height:1.8;">Type your favorite Bible verse, choose your style — our AI will generate a custom design. Love it? Order it and we'll print it just for you.</p>
-  </div>
-
-  <!-- Studio Layout -->
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:1060px;margin:0 auto;position:relative;z-index:2;" class="studio-grid">
-
-    <!-- LEFT: Controls -->
-    <div style="display:flex;flex-direction:column;gap:1.5rem;">
-
-      <!-- Verse input -->
-      <div>
-        <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;">Your Verse or Scripture</label>
-        <textarea id="verseInput" rows="3" placeholder="e.g. &quot;I can do all things through Christ who strengthens me&quot; — Philippians 4:13"
-          style="width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(184,137,42,.25);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.95rem;padding:.9rem 1.1rem;outline:none;resize:vertical;line-height:1.7;transition:border-color .2s;"
-          onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.25)'"></textarea>
-      </div>
-
-      <!-- Style pills -->
-      <div>
-        <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem;">Design Style</label>
-        <div style="display:flex;flex-wrap:wrap;gap:.6rem;" id="stylePills">
-          <button class="spill active" onclick="selectStyle(this,'Bold Streetwear')">Bold Streetwear</button>
-          <button class="spill" onclick="selectStyle(this,'Vintage Gospel')">Vintage Gospel</button>
-          <button class="spill" onclick="selectStyle(this,'Minimalist')">Minimalist</button>
-          <button class="spill" onclick="selectStyle(this,'Watercolor')">Watercolor</button>
-          <button class="spill" onclick="selectStyle(this,'Hand Lettered')">Hand Lettered</button>
-          <button class="spill" onclick="selectStyle(this,'Dark & Dramatic')">Dark & Dramatic</button>
-        </div>
-      </div>
-
-      <!-- Garment + Color -->
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;">
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;">Garment</label>
-          <select id="garmentSelect" style="width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(184,137,42,.25);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.85rem 1rem;outline:none;-webkit-appearance:none;transition:border-color .2s;"
-            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.25)'">
-            <option value="T-Shirt">T-Shirt</option>
-            <option value="Hoodie">Hoodie</option>
-            <option value="Sweatshirt">Sweatshirt</option>
-            <option value="Tank Top">Tank Top</option>
-          </select>
-        </div>
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;">Shirt Color</label>
-          <select id="colorSelect" style="width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(184,137,42,.25);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.85rem 1rem;outline:none;-webkit-appearance:none;transition:border-color .2s;"
-            onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.25)'">
-            <option value="Black">Black</option>
-            <option value="White">White</option>
-            <option value="Charcoal Grey">Charcoal Grey</option>
-            <option value="Cream">Cream</option>
-            <option value="Navy">Navy</option>
-          </select>
-        </div>
-      </div>
-
-      <!-- Generate button -->
-      <button id="generateBtn" onclick="generateDesign()"
-        style="width:100%;padding:1.1rem;background:var(--gold);color:var(--charcoal);border:none;font-family:'Barlow Condensed',sans-serif;font-size:.9rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;cursor:pointer;transition:background .2s,transform .15s;display:flex;align-items:center;justify-content:center;gap:.75rem;">
-        <span id="btnSpinner" style="display:none;width:17px;height:17px;border:2px solid rgba(28,26,23,.3);border-top-color:var(--charcoal);border-radius:50%;animation:spin .7s linear infinite;flex-shrink:0;"></span>
-        <span id="btnLabel">+ Generate My Design</span>
-      </button>
-
-      <!-- Info note -->
-      <p style="font-size:.78rem;color:var(--stone);line-height:1.7;padding-left:1rem;border-left:2px solid rgba(184,137,42,.2);">AI will create a unique graphic concept inspired by your verse and style. Every design is one-of-a-kind — no two are ever the same. <strong style="color:var(--gold-light);">$59 flat · made to order · free to generate.</strong></p>
-    </div>
-
-    <!-- RIGHT: Mockup Preview -->
-    <div style="display:flex;flex-direction:column;gap:1.25rem;">
-
-      <!-- T-shirt mockup canvas -->
-      <div id="mockupBox" style="background:var(--deep-brown);border:1px solid rgba(184,137,42,.15);min-height:400px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;">
-
-        <!-- Empty state -->
-        <div id="emptyState" style="display:flex;flex-direction:column;align-items:center;gap:1rem;text-align:center;padding:3rem;">
-          <div style="font-size:4rem;opacity:.12;font-family:serif;"><span class="css-cross"></span></div>
-          <p style="font-size:.85rem;color:var(--stone);max-width:200px;line-height:1.75;">Enter your verse and hit Generate to see your design come to life</p>
-        </div>
-
-        <!-- Loading state -->
-        <div id="loadingState" style="display:none;flex-direction:column;align-items:center;gap:1.25rem;text-align:center;padding:3rem;">
-          <div style="width:52px;height:52px;border:2px solid rgba(184,137,42,.2);border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite;"></div>
-          <p style="font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);">Creating Your Design</p>
-          <p id="loadingVerse" style="font-family:'Playfair Display',serif;font-style:italic;font-size:.85rem;color:var(--stone-light);max-width:210px;line-height:1.6;"></p>
-        </div>
-
-        <!-- Result state -->
-        <div id="resultState" style="display:none;width:100%;height:100%;flex-direction:column;">
-          <!-- Shirt mockup with design overlaid -->
-          <div style="position:relative;display:flex;align-items:center;justify-content:center;padding:2rem;flex:1;">
-            <!-- SVG shirt shape -->
-            <svg id="shirtSvg" viewBox="0 0 220 240" style="width:100%;max-width:260px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.5));">
-              <path id="shirtPath" d="M70,10 L10,45 L30,65 L50,55 L50,230 L170,230 L170,55 L190,65 L210,45 L150,10 Q140,30 110,30 Q80,30 70,10 Z" fill="#1a1a1a" stroke="rgba(184,137,42,0.2)" stroke-width="1"/>
-            </svg>
-            <!-- Generated design image overlaid on chest -->
-            <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-44%);width:38%;pointer-events:none;">
-              <img id="designImg" src="" alt="Generated design" style="width:100%;display:block;border-radius:2px;mix-blend-mode:screen;opacity:.95;">
-            </div>
-          </div>
-          <!-- Verse label under shirt -->
-          <div style="padding:1rem 1.5rem 1.5rem;border-top:1px solid rgba(184,137,42,.1);">
-            <p id="resultVerse" style="font-family:'Playfair Display',serif;font-style:italic;font-size:.85rem;color:var(--gold);line-height:1.6;margin-bottom:.25rem;"></p>
-            <p id="resultMeta" style="font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--stone);"></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Action buttons (shown after generation) -->
-      <div id="actionBtns" style="display:none;gap:.75rem;">
-        <button onclick="regenerate()" style="flex:1;padding:.85rem;font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;border:1px solid rgba(184,137,42,.3);background:transparent;color:var(--stone-light);transition:all .18s;" onmouseover="this.style.borderColor='var(--gold)';this.style.color='var(--gold)'" onmouseout="this.style.borderColor='rgba(184,137,42,.3)';this.style.color='var(--stone-light)'">↺ Try Again</button>
-        <button onclick="openOrderModal()" style="flex:1;padding:.85rem;font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;border:none;background:var(--gold);color:var(--charcoal);transition:background .2s;" onmouseover="this.style.background='var(--gold-light)'" onmouseout="this.style.background='var(--gold)'">Order This Design →</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ORDER MODAL -->
-<div id="orderModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:300;align-items:center;justify-content:center;padding:2rem;">
-  <div style="background:var(--deep-brown);border:1px solid rgba(184,137,42,.25);max-width:500px;width:100%;padding:2.5rem;position:relative;max-height:90vh;overflow-y:auto;">
-    <button onclick="closeOrderModal()" style="position:absolute;top:1.25rem;right:1.25rem;background:none;border:none;color:var(--stone);cursor:pointer;font-size:1.5rem;line-height:1;transition:color .2s;" onmouseover="this.style.color='var(--cream)'" onmouseout="this.style.color='var(--stone)'">✕</button>
-
-    <!-- Form -->
-    <div id="modalForm">
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--warm-white);margin-bottom:.3rem;">Place Your Order</h3>
-      <p style="font-size:.85rem;color:var(--stone);margin-bottom:1.75rem;line-height:1.6;">We'll print your custom design and ship it straight to you. Each piece is made to order — yours alone.</p>
-
-      <!-- Design preview summary -->
-      <div id="modalDesignSummary" style="background:rgba(0,0,0,.3);border:1px solid rgba(184,137,42,.15);padding:1rem 1.25rem;margin-bottom:1.75rem;display:flex;gap:1rem;align-items:center;">
-        <img id="modalThumb" src="" alt="" style="width:70px;height:70px;object-fit:cover;border:1px solid rgba(184,137,42,.2);">
-        <div>
-          <p style="font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--cream);margin-bottom:.3rem;">Your Custom Design</p>
-          <p id="modalVerseLabel" style="font-family:'Playfair Display',serif;font-style:italic;font-size:.8rem;color:var(--stone-light);line-height:1.5;"></p>
-        </div>
-      </div>
-
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;">
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">First Name</label>
-          <input type="text" id="oFirstName" placeholder="John" style="width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;" onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.2)'">
-        </div>
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">Last Name</label>
-          <input type="text" id="oLastName" placeholder="3:16" style="width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;" onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.2)'">
-        </div>
-      </div>
-      <div style="margin-bottom:.75rem;">
-        <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">Email</label>
-        <input type="text" id="oEmail" placeholder="you@example.com" style="width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;" onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.2)'">
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;">
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">Size</label>
-          <select id="oSize" style="width:100%;background:#2E2419;border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;-webkit-appearance:none;">
-            <option>S</option><option>M</option><option selected>L</option><option>XL</option><option>2XL</option><option>3XL</option>
-          </select>
-        </div>
-        <div>
-          <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">Qty</label>
-          <select id="oQty" style="width:100%;background:#2E2419;border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;-webkit-appearance:none;">
-            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
-          </select>
-        </div>
-      </div>
-      <div style="margin-bottom:1.5rem;">
-        <label style="display:block;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;">Shipping Address</label>
-        <input type="text" id="oAddress" placeholder="123 Faith Lane, Atlanta, GA 30301" style="width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(184,137,42,.2);color:var(--cream);font-family:'Barlow',sans-serif;font-size:.9rem;padding:.8rem 1rem;outline:none;" onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='rgba(184,137,42,.2)'">
-      </div>
-      <!-- Price summary -->
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;background:rgba(184,137,42,0.08);border:1px solid rgba(184,137,42,0.2);margin-bottom:1rem;">
-        <div>
-          <p style="font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-bottom:.2rem;">Custom AI Design · Made to Order</p>
-          <p style="font-size:.8rem;color:var(--stone);line-height:1.5;">One-of-a-kind · Includes printing & handling</p>
-        </div>
-        <div style="text-align:right;">
-          <p style="font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:900;color:var(--gold);line-height:1;">$59</p>
-          <p style="font-family:'Barlow Condensed',sans-serif;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--stone);">+ shipping</p>
-        </div>
-      </div>
-
-      <button onclick="submitOrder()" style="width:100%;padding:1rem;background:var(--gold);color:var(--charcoal);border:none;font-family:'Barlow Condensed',sans-serif;font-size:.88rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;cursor:pointer;transition:background .2s;" onmouseover="this.style.background='var(--gold-light)'" onmouseout="this.style.background='var(--gold)'"><span class="css-cross"></span> Confirm My Order — $59</button>
-    </div>
-
-    <!-- Success state -->
-    <div id="modalSuccess" style="display:none;text-align:center;padding:2rem 0;">
-      <div style="font-size:3rem;margin-bottom:1rem;"><span class="css-cross"></span></div>
-      <h4 style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;color:var(--warm-white);margin-bottom:.75rem;">Almost There!</h4>
-      <p style="font-size:.9rem;color:var(--stone-light);line-height:1.8;max-width:320px;margin:0 auto 1rem;">Your design details are saved. You're being redirected to our secure Stripe checkout to complete your $59 payment...</p>
-      <div style="display:flex;align-items:center;justify-content:center;gap:.6rem;margin-bottom:1.5rem;">
-        <div style="width:14px;height:14px;border:2px solid rgba(184,137,42,.3);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite;"></div>
-        <span style="font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--stone);">Opening Stripe...</span>
-      </div>
-      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:.85rem;color:var(--gold);">"Whatever you do, work at it with all your heart." — Colossians 3:23</p>
-    </div>
-  </div>
-</div>
-
-<style>
-  .spill {
-    font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-    padding:.5rem 1rem;border:1px solid rgba(184,137,42,.25);background:transparent;color:var(--stone-light);cursor:pointer;transition:all .18s;
-  }
-  .spill:hover,.spill.active{border-color:var(--gold);background:rgba(184,137,42,.12);color:var(--gold);}
-  @keyframes spin{to{transform:rotate(360deg);}}
-  @media(max-width:780px){.studio-grid{grid-template-columns:1fr!important;}}
-  #actionBtns{display:flex;}
-</style>
-
-<script>
-  let selectedStyle = 'Bold Streetwear';
-  let currentDesignUrl = '';
-  let currentVerse = '';
-
-  function selectStyle(el, style) {
-    document.querySelectorAll('.spill').forEach(p => p.classList.remove('active'));
-    el.classList.add('active');
-    selectedStyle = style;
-  }
-
-  async function generateDesign() {
-    const verse = document.getElementById('verseInput').value.trim();
-    if (!verse) {
-      document.getElementById('verseInput').style.borderColor = 'var(--rust)';
-      document.getElementById('verseInput').placeholder = '⚠ Please enter a verse first...';
-      setTimeout(() => {
-        document.getElementById('verseInput').style.borderColor = 'rgba(184,137,42,.25)';
-        document.getElementById('verseInput').placeholder = 'e.g. "I can do all things through Christ who strengthens me" — Philippians 4:13';
-      }, 2500);
-      return;
-    }
-
-    currentVerse = verse;
-    const garment = document.getElementById('garmentSelect').value;
-    const color = document.getElementById('colorSelect').value;
-
-    // Update shirt color
-    const shirtColors = { 'Black':'#111','White':'#f5f0e8','Charcoal Grey':'#3a3a3a','Cream':'#e8e0d0','Navy':'#1a2340' };
-    document.getElementById('shirtPath').setAttribute('fill', shirtColors[color] || '#1a1a1a');
-
-    // Show loading
-    document.getElementById('emptyState').style.display = 'none';
-    document.getElementById('resultState').style.display = 'none';
-    document.getElementById('loadingState').style.display = 'flex';
-    document.getElementById('actionBtns').style.display = 'none';
-    document.getElementById('loadingVerse').textContent = '"' + verse.substring(0,60) + (verse.length>60?'…':'"');
-
-    const btn = document.getElementById('generateBtn');
-    btn.disabled = true;
-    document.getElementById('btnSpinner').style.display = 'block';
-    document.getElementById('btnLabel').textContent = 'Creating…';
-
-    try {
-      // Call Claude to generate a detailed image prompt
-      const promptRes = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
-          max_tokens: 300,
-          messages: [{
-            role: "user",
-            content: `You are a creative director for a Christian streetwear clothing brand called CHOSEN.
-A customer wants a custom t-shirt design based on this verse: "${verse}"
-Style preference: ${selectedStyle}
-Garment: ${garment} (${color})
-
-Write a concise image generation prompt (under 120 words) for creating a graphic design to be printed on the front of this ${garment}. 
-The design should be a striking graphic — NOT a photo of a person or shirt. Think: symbolic, typographic, or illustrated artwork suitable for screen printing.
-Focus on: visual symbols related to the verse, the scripture text styled beautifully, faith-based imagery (cross, light, dove, crown, etc.), consistent with ${selectedStyle} aesthetic.
-Return ONLY the image prompt, nothing else.`
-          }]
-        })
-      });
-
-      const promptData = await promptRes.json();
-      const imagePrompt = promptData.content?.[0]?.text?.trim() || `Christian streetwear graphic design for "${verse}", ${selectedStyle} style, bold typography, cross imagery, golden tones on dark background, screen print art`;
-
-      // Use Claude to generate an SVG/canvas-based design description we render ourselves
-      // Since we can't call image generation APIs, we'll use Claude to create an SVG design
-      const svgRes = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "claude-sonnet-4-20250514",
-          max_tokens: 2000,
-          messages: [{
-            role: "user",
-            content: `Create a beautiful SVG graphic design for a Christian ${garment} based on this verse: "${verse}"
-Style: ${selectedStyle}
-Shirt color: ${color}
-
-Requirements:
-- Output ONLY a raw SVG element (starting with <svg and ending with </svg>), no other text
-- viewBox="0 0 300 300"
-- Transparent background (no rect fill covering the whole thing)
-- Include: stylized verse text or key words, a symbolic faith icon (cross, dove, rays of light, crown of thorns, anchor, etc.)
-- Use colors that look great on a ${color} shirt: golds (#B8892A, #D4AA50), whites (#FAF8F4), warm creams, deep shadows
-- Make it look like a real screen-print graphic — bold, iconic, wearable
-- ${selectedStyle === 'Minimalist' ? 'Keep it clean and simple with minimal elements' : ''}
-- ${selectedStyle === 'Bold Streetwear' ? 'Make it bold, graphic, high contrast like a streetwear drop' : ''}
-- ${selectedStyle === 'Vintage Gospel' ? 'Use distressed textures, vintage feel, classic church aesthetic' : ''}
-- ${selectedStyle === 'Watercolor' ? 'Use soft, flowing shapes suggesting watercolor washes' : ''}
-- ${selectedStyle === 'Hand Lettered' ? 'Feature the text prominently with a hand-lettered feel' : ''}
-- ${selectedStyle === 'Dark & Dramatic' ? 'Use dramatic contrasts, bold imagery, powerful feel' : ''}
-SVG only:`
-          }]
-        })
-      });
-
-      const svgData = await svgRes.json();
-      let svgContent = svgData.content?.[0]?.text?.trim() || '';
-
-      // Clean up the SVG
-      svgContent = svgContent.replace(/```svg|```xml|```/g, '').trim();
-      if (!svgContent.startsWith('<svg')) {
-        const idx = svgContent.indexOf('<svg');
-        if (idx !== -1) svgContent = svgContent.substring(idx);
-      }
-      const endIdx = svgContent.lastIndexOf('</svg>');
-      if (endIdx !== -1) svgContent = svgContent.substring(0, endIdx + 6);
-
-      // Convert SVG to data URL
-      const blob = new Blob([svgContent], { type: 'image/svg+xml' });
-      const url = URL.createObjectURL(blob);
-      currentDesignUrl = url;
-
-      // Show result
-      document.getElementById('loadingState').style.display = 'none';
-      document.getElementById('resultState').style.display = 'flex';
-      document.getElementById('designImg').src = url;
-      document.getElementById('resultVerse').textContent = '"' + verse.substring(0,80) + (verse.length>80?'…':'"');
-      document.getElementById('resultMeta').textContent = selectedStyle + ' · ' + color + ' ' + garment;
-      document.getElementById('actionBtns').style.display = 'flex';
-
-    } catch (err) {
-      console.error(err);
-      document.getElementById('loadingState').style.display = 'none';
-      document.getElementById('emptyState').style.display = 'flex';
-      document.getElementById('emptyState').innerHTML = '<div style="font-size:2rem;opacity:.4;">⚠</div><p style="font-size:.85rem;color:var(--stone);max-width:200px;line-height:1.75;">Something went wrong. Please try again in a moment.</p>';
-    }
-
-    btn.disabled = false;
-    document.getElementById('btnSpinner').style.display = 'none';
-    document.getElementById('btnLabel').textContent = '+ Generate My Design';
-  }
-
-  function regenerate() {
-    document.getElementById('resultState').style.display = 'none';
-    document.getElementById('actionBtns').style.display = 'none';
-    document.getElementById('emptyState').style.display = 'flex';
-    generateDesign();
-  }
-
-  function openOrderModal() {
-    const modal = document.getElementById('orderModal');
-    modal.style.display = 'flex';
-    document.getElementById('modalThumb').src = currentDesignUrl;
-    const v = currentVerse;
-    document.getElementById('modalVerseLabel').textContent = '"' + v.substring(0,70) + (v.length>70?'…':'"');
-  }
-
-  function closeOrderModal() {
-    document.getElementById('orderModal').style.display = 'none';
-    document.getElementById('modalForm').style.display = 'block';
-    document.getElementById('modalSuccess').style.display = 'none';
-  }
-
-  function submitOrder() {
-    const firstName = document.getElementById("oFirstName").value.trim();
-    const lastName = document.getElementById("oLastName").value.trim();
-    const email = document.getElementById("oEmail").value.trim();
-    const address = document.getElementById("oAddress").value.trim();
-    const size = document.getElementById("oSize").value;
-    const qty = document.getElementById("oQty").value;
-    const garment = document.getElementById("garmentSelect").value;
-    const color = document.getElementById("colorSelect").value;
-
-    if (!firstName || !email || !address) {
-      alert("Please fill in your name, email, and address to continue.");
-      return;
-    }
-
-    // ✏️  Replace with your real Stripe Payment Link URL
-    const STRIPE_LINK = "https://buy.stripe.com/YOUR_STRIPE_PAYMENT_LINK";
-
-    const orderDetails = {
-      name: firstName + " " + lastName,
-      email, address, size, qty, garment, color,
-      verse: currentVerse,
-      style: selectedStyle,
-      orderId: "CHO-" + Date.now().toString().slice(-6)
-    };
-    sessionStorage.setItem("chosenOrder", JSON.stringify(orderDetails));
-
-    // Show success message then open Stripe in new tab
-    document.getElementById("modalForm").style.display = "none";
-    document.getElementById("modalSuccess").style.display = "block";
-
-    const params = new URLSearchParams({ prefilled_email: email });
-    setTimeout(() => {
-      window.open(STRIPE_LINK + "?" + params.toString(), "_blank");
-    }, 2200);
-  }
-
-  // Close modal on overlay click
-  document.getElementById('orderModal').addEventListener('click', function(e) {
-    if (e.target === this) closeOrderModal();
-  });
-</script>
-
-<!-- SIGNUP -->
-<section class="signup" id="signup" style="position:relative;">
-  <!-- Coming Soon Overlay -->
-  <div style="position:absolute;inset:0;background:rgba(14,12,10,0.82);z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;backdrop-filter:blur(3px);">
-    <div style="border:1px solid rgba(184,137,42,0.4);padding:.4rem 1.25rem;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);">Coming Soon</div>
-    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:var(--stone-light);">Email list launching shortly</p>
-  </div>
-  <h2>Be First to Know.</h2>
-  <p>Join the CHOSEN community — early access, launch announcements, and faith-filled content straight to your inbox.</p>
-  <div class="signup-form">
-    <input type="email" placeholder="Enter your email address">
-    <button type="button">Join the Movement</button>
-  </div>
-</section>
+<!-- JARVIS: NEW COLLECTIONS GO ABOVE THIS LINE -->
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">CHOSEN</div>
-  <p>© 2025 Chosen Apparel Co. — Wear what you believe.</p>
-  <ul class="footer-links">
-    <li><a href="#">Instagram</a></li>
-    <li><a href="#">TikTok</a></li>
-    <li><a href="#">Contact</a></li>
-    <li><a href="#">FAQ</a></li>
-  </ul>
+  <p>© <span id="yr">2026</span> Chosen Apparel Co. — Wear what you believe.</p>
 </footer>
 
 
@@ -2728,13 +2307,19 @@ SVG only:`
     if (vEl && vEl._viewer && !reduce) vEl._viewer.spin();
   });
 
-  /* warm the cache so color swaps don't flicker */
-  window.addEventListener('load', function () {
-    document.querySelectorAll('.color-dot').forEach(function (d) {
-      new Image().src = d.getAttribute('data-front');
-      new Image().src = d.getAttribute('data-back');
-    });
-  });
+  /* warm the cache for one product's colors when a shopper reaches it (not every image on page load) */
+  if ('IntersectionObserver' in window) {
+    var warm = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.querySelectorAll('.color-dot').forEach(function (d) {
+          new Image().src = d.getAttribute('data-front'); new Image().src = d.getAttribute('data-back');
+        });
+        warm.unobserve(e.target);
+      });
+    }, { rootMargin: '300px' });
+    document.querySelectorAll('.showcase').forEach(function (a) { warm.observe(a); });
+  }
 
   /* ───────── scroll: nav, parallax, reveals ───────── */
   var nav = document.getElementById('nav');
@@ -2806,7 +2391,6 @@ SVG only:`
     var btn = document.getElementById(id + '-buy');
     if (btn) btn.addEventListener('click', function () {
       var d = details(id);
-      fbq('track', 'AddToCart', d);
       fbq('track', 'InitiateCheckout', { content_ids: d.content_ids, content_name: d.content_name,
                                           value: d.value, currency: 'USD', num_items: 1 });
     });
@@ -2857,6 +2441,35 @@ SVG only:`
     fbq('track', 'Purchase', { content_ids: d.content_ids, content_name: PRODUCTS[paid].name, content_type: 'product',
                                value: PRODUCTS[paid].price, currency: 'USD', num_items: 1 });
   }
+})();
+</script>
+
+<script>
+/* Shop-all grid: one card per product section, so new designs show up here on their own.
+   Cards jump to the product; links like wearchosen.com/#psalm-tee open on that product (for ads). */
+(function () {
+  var grid = document.getElementById('shop-grid'); if (!grid) return;
+  var items = document.querySelectorAll('article.showcase[data-product]');
+  items.forEach(function (a) {
+    var id = a.getAttribute('data-product');
+    a.id = a.id || id;
+    var dot = a.querySelector('.color-dot.active') || a.querySelector('.color-dot');
+    var model = a.querySelector('.lifestyle-slide img');
+    var side = a.getAttribute('data-card') === 'front' ? 'data-front' : 'data-back';
+    var img = model ? model.getAttribute('src') : (dot ? dot.getAttribute(side) : '');
+    var price = a.querySelector('.showcase-price');
+    var card = document.createElement('a');
+    card.className = 'shop-card'; card.href = '#' + id;
+    card.innerHTML = '<img loading="lazy" decoding="async" alt="">' +
+      '<div class="sc-body"><span class="sc-name"></span><span class="sc-price"></span></div>';
+    card.querySelector('img').src = img;
+    card.querySelector('img').alt = a.getAttribute('data-name') || '';
+    card.querySelector('.sc-name').textContent = a.getAttribute('data-name') || '';
+    card.querySelector('.sc-price').textContent = price ? price.textContent.trim() : '';
+    grid.appendChild(card);
+  });
+  var yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
+  if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function () { t.scrollIntoView(); }, 50); }
 })();
 </script>
 </body>
