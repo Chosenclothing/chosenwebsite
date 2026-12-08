@@ -1,0 +1,311 @@
+{
+  "giving": {
+    "percent": 10,
+    "at_least": true,
+    "ministry": "",
+    "gifts": []
+  },
+  "products": [
+    {
+      "slug": "psalm-tee",
+      "name": "Psalm 23:4 Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "The Shepherd Collection",
+      "collection_note": "Drop one, from Psalm 23:4",
+      "card_side": "back",
+      "order": 1,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "psalm-tee-black-front.jpg",
+          "back": "psalm-tee-black-back.jpg",
+          "link": "https://buy.stripe.com/4gM8wPgOngP5e5JciY6EU06"
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "psalm-tee-white-front.jpg",
+          "back": "psalm-tee-white-back.jpg",
+          "link": "https://buy.stripe.com/9B63cv55F6ar3r50Ag6EU07"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#1b2a4a",
+          "front": "psalm-tee-navy-front.jpg",
+          "back": "psalm-tee-navy-back.jpg",
+          "link": "https://buy.stripe.com/cNifZhbu3eGX8Lp2Io6EU08"
+        },
+        {
+          "name": "Apricot",
+          "swatch": "#e3a873",
+          "front": "psalm-tee-apricot-front.jpg",
+          "back": "psalm-tee-apricot-back.jpg",
+          "link": "https://buy.stripe.com/14AaEXapZfL13r52Io6EU09"
+        }
+      ]
+    },
+    {
+      "slug": "psalm-hoodie",
+      "name": "Psalm 23:4 Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "The Shepherd Collection",
+      "collection_note": "Drop one, from Psalm 23:4",
+      "card_side": "back",
+      "order": 2,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "psalm-hoodie-black-front.jpg",
+          "back": "psalm-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/00w3cv55FaqH6Dh5UA6EU0a"
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "psalm-hoodie-white-front.jpg",
+          "back": "psalm-hoodie-white-back.jpg",
+          "link": "https://buy.stripe.com/28E00jdCb8ize5J82I6EU0b"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#4a3728",
+          "front": "psalm-hoodie-coffee-front.jpg",
+          "back": "psalm-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/aFa14n69J0Q7aTx82I6EU0c"
+        },
+        {
+          "name": "Jeans Blue",
+          "swatch": "#3b5a80",
+          "front": "psalm-hoodie-blue-front.jpg",
+          "back": "psalm-hoodie-blue-back.jpg",
+          "link": "https://buy.stripe.com/9B6eVddCb56n2n12Io6EU0d"
+        }
+      ]
+    },
+    {
+      "slug": "fom-tee",
+      "name": "Fishers of Men Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Follow me, and I will make you fishers of men.",
+      "reference": "Matthew 4:19",
+      "collection": "Fishers of Men Collection",
+      "collection_note": "Drop two, from Matthew 4:19",
+      "card_side": "back",
+      "order": 3,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "fom-tee-black-front.jpg",
+          "back": "fom-tee-black-back.jpg",
+          "link": "https://buy.stripe.com/00wfZh2Xx2Yf8LpaaQ6EU0e"
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "fom-tee-white-front.jpg",
+          "back": "fom-tee-white-back.jpg",
+          "link": "https://buy.stripe.com/14A14n7dNbuL8Lp4Qw6EU0f"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#1b2a4a",
+          "front": "fom-tee-navy-front.jpg",
+          "back": "fom-tee-navy-back.jpg",
+          "link": "https://buy.stripe.com/4gMeVd9lVcyP6Dh6YE6EU0g"
+        },
+        {
+          "name": "Sky Blue",
+          "swatch": "#7ec8e3",
+          "front": "fom-tee-blue-front.jpg",
+          "back": "fom-tee-blue-back.jpg",
+          "link": "https://buy.stripe.com/eVq6oHcy756n4v96YE6EU0h"
+        }
+      ]
+    },
+    {
+      "slug": "king-jesus",
+      "name": "King Jesus Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "For he must reign, till he hath put all enemies under his feet.",
+      "reference": "1 Corinthians 15:25",
+      "collection": "King Jesus Collection",
+      "collection_note": "From 1 Corinthians 15:25",
+      "card_side": "front",
+      "order": 4,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "king-jesus-black-front.jpg",
+          "back": "king-jesus-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa4gzapZaqH0eT6YE6EU0i"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "king-jesus-grey-front.jpg",
+          "back": "king-jesus-grey-back.jpg",
+          "link": "https://buy.stripe.com/cNi28rgOn2Yf7HlaaQ6EU0j"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "king-jesus-coffee-front.jpg",
+          "back": "king-jesus-coffee-back.jpg",
+          "link": "https://buy.stripe.com/bJe9ATcy76ar2n15UA6EU0k"
+        }
+      ]
+    },
+    {
+      "slug": "child-of-god",
+      "name": "Child of God Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God.",
+      "reference": "1 John 3:1",
+      "collection": "Child of God Collection",
+      "collection_note": "From 1 John 3:1",
+      "card_side": "back",
+      "order": 5,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "cog-black-front.jpg",
+          "back": "cog-black-back.jpg",
+          "link": "https://buy.stripe.com/bJe14nbu342jaTxdn26EU0q"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "cog-grey-front.jpg",
+          "back": "cog-grey-back.jpg",
+          "link": "https://buy.stripe.com/7sYaEXapZ0Q74v9fva6EU0r"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "cog-coffee-front.jpg",
+          "back": "cog-coffee-back.jpg",
+          "link": "https://buy.stripe.com/28EbJ1dCb2Yf1iX6YE6EU0t"
+        },
+        {
+          "name": "Pink",
+          "swatch": "#e6bec8",
+          "front": "cog-pink-front.jpg",
+          "back": "cog-pink-back.jpg",
+          "link": "https://buy.stripe.com/aFa4gz9lV9mD8Lper66EU0s"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "cog-navy-front.jpg",
+          "back": "cog-navy-back.jpg",
+          "link": "https://buy.stripe.com/dRmdR9fKjdCT7Hl4Qw6EU0u"
+        }
+      ]
+    },
+    {
+      "slug": "amatb",
+      "name": "Ask Me About The Bible Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.",
+      "reference": "Matthew 28:19",
+      "collection": "Ask Me About The Bible Collection",
+      "collection_note": "From Matthew 28:19",
+      "card_side": "back",
+      "order": 6,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "amatb-black-front.jpg",
+          "back": "amatb-black-back.jpg",
+          "link": "https://buy.stripe.com/8x2aEX55F0Q71iX82I6EU0l"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "amatb-grey-front.jpg",
+          "back": "amatb-grey-back.jpg",
+          "link": "https://buy.stripe.com/5kQfZhfKj7ev2n1gze6EU0m"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "amatb-coffee-front.jpg",
+          "back": "amatb-coffee-back.jpg",
+          "link": "https://buy.stripe.com/00wdR92XxeGXgdR4Qw6EU0o"
+        },
+        {
+          "name": "Pink",
+          "swatch": "#e6bec8",
+          "front": "amatb-pink-front.jpg",
+          "back": "amatb-pink-back.jpg",
+          "link": "https://buy.stripe.com/bJedR9bu30Q78Lper66EU0n"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "amatb-navy-front.jpg",
+          "back": "amatb-navy-back.jpg",
+          "link": "https://buy.stripe.com/aFacN5apZ1Ub9Pt82I6EU0p"
+        }
+      ]
+    },
+    {
+      "slug": "be-still",
+      "name": "Be Still Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Be still, and know that I am God",
+      "reference": "Psalm 46:10",
+      "collection": "Be Still Collection",
+      "collection_note": "From Psalm 46:10",
+      "card_side": "back",
+      "order": 7,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "be-still-black-front.jpg",
+          "back": "be-still-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa7sLeGf0Q73r5fva6EU0v"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "be-still-coffee-front.jpg",
+          "back": "be-still-coffee-back.jpg",
+          "link": "https://buy.stripe.com/8x2aEX41BaqHe5JbeU6EU0w"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "be-still-cream-front.jpg",
+          "back": "be-still-cream-back.jpg",
+          "link": "https://buy.stripe.com/4gM4gzapZ9mD3r55UA6EU0x"
+        }
+      ]
+    }
+  ]
+}
