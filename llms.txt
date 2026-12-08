@@ -1,0 +1,23 @@
+# CHOSEN
+
+> CHOSEN (wearchosen.com) is a faith-rooted Christian apparel brand selling scripture t-shirts and hoodies. Every design is built on one Bible verse, printed to order in sizes S-2XL, with secure checkout through Stripe. At least 10% of every sale goes to ministry.
+
+## Designs
+
+- [Be Still Tee](https://wearchosen.com/product/be-still/): “Be still, and know that I am God” (Psalm 46:10). $45. Colors: Black, Coffee, Cream.
+- [Ask Me About The Bible Tee](https://wearchosen.com/product/amatb/): “Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.” (Matthew 28:19). $45. Colors: Black, Grey, Coffee, Pink, Navy.
+- [Child of God Tee](https://wearchosen.com/product/child-of-god/): “Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God.” (1 John 3:1). $45. Colors: Black, Grey, Coffee, Pink, Navy.
+- [King Jesus Tee](https://wearchosen.com/product/king-jesus/): “For he must reign, till he hath put all enemies under his feet.” (1 Corinthians 15:25). $45. Colors: Black, Grey.
+- [Fishers of Men Tee](https://wearchosen.com/product/fom-tee/): “Follow me, and I will make you fishers of men.” (Matthew 4:19). $45. Colors: Black, White, Navy, Sky Blue.
+- [Psalm 23:4 Hoodie](https://wearchosen.com/product/psalm-hoodie/): “Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.” (Psalm 23:4). $60. Colors: Black, White, Coffee, Jeans Blue.
+- [Psalm 23:4 Tee](https://wearchosen.com/product/psalm-tee/): “Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.” (Psalm 23:4). $45. Colors: Black, White, Navy, Apricot.
+
+## Pages
+
+- [New designs](https://wearchosen.com/new/)
+- [Shirts](https://wearchosen.com/shirts/)
+- [Hoodies](https://wearchosen.com/hoodies/)
+- [Collections](https://wearchosen.com/collections/)
+- [Find your verse (search)](https://wearchosen.com/search/)
+- [Our mission](https://wearchosen.com/mission/)
+- [Giving](https://wearchosen.com/giving/): at least 10% of every sale goes to ministry; every real gift is listed there.
