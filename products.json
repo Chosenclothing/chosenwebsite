@@ -3,7 +3,39 @@
     "percent": 10,
     "at_least": true,
     "ministry": "",
-    "gifts": []
+    "gifts": [],
+    "partners_pending": [
+      {
+        "name": "Wycliffe Bible Translators",
+        "cause": "Bible translation",
+        "what": "Translates the Bible into languages that don’t have it yet, so people can read God’s Word in their own language.",
+        "link": "https://www.wycliffe.org/donate"
+      },
+      {
+        "name": "Compassion International",
+        "cause": "Children in poverty",
+        "what": "Sponsors children in poverty through local churches, with food, school, health care and the gospel.",
+        "link": "https://www.compassion.com/sponsor-a-child/"
+      },
+      {
+        "name": "Samaritan’s Purse",
+        "cause": "Disaster relief",
+        "what": "Brings emergency help like food, clean water, shelter and medicine to people hit by war, disaster and disease, in Jesus’ name.",
+        "link": "https://www.samaritanspurse.org/our-ministry/donate-online/"
+      },
+      {
+        "name": "Open Doors",
+        "cause": "Persecuted Christians",
+        "what": "Stands with Christians who are persecuted for their faith, with Bibles, training and practical help.",
+        "link": "https://www.opendoorsus.org/donatenow"
+      },
+      {
+        "name": "Water Mission",
+        "cause": "Clean water",
+        "what": "A Christian engineering nonprofit building safe water systems for communities that don’t have clean water.",
+        "link": "https://watermission.org/join-us/give"
+      }
+    ]
   },
   "products": [
     {
@@ -161,13 +193,6 @@
           "front": "king-jesus-grey-front.jpg",
           "back": "king-jesus-grey-back.jpg",
           "link": "https://buy.stripe.com/cNi28rgOn2Yf7HlaaQ6EU0j"
-        },
-        {
-          "name": "Coffee",
-          "swatch": "#5c4435",
-          "front": "king-jesus-coffee-front.jpg",
-          "back": "king-jesus-coffee-back.jpg",
-          "link": "https://buy.stripe.com/bJe9ATcy76ar2n15UA6EU0k"
         }
       ]
     },
