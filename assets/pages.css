@@ -95,6 +95,13 @@ main { display: block; }
 .give-total b { font: 700 2rem 'Playfair Display', serif; color: var(--gold-light); }
 .give-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
 .give-table th, .give-table td { text-align: left; padding: .6rem .4rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+.goal { max-width: 44rem; border: 1px solid rgba(184,137,42,.35); background: rgba(184,137,42,.05); padding: 1.4rem 1.4rem 1.2rem; margin: 0 0 1rem; }
+.goal-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: .9rem; }
+.goal-top b { font: 700 1.9rem 'Playfair Display', serif; color: var(--gold-light); }
+.goal-top small { font: 400 .95rem 'Barlow', sans-serif; color: var(--stone-light); }
+.goal-track { height: 14px; background: rgba(255,255,255,.07); border: 1px solid rgba(184,137,42,.3); overflow: hidden; }
+.goal-track i { display: block; height: 100%; min-width: 4px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); box-shadow: 0 0 14px rgba(212,170,80,.6); transition: width 1.2s ease; }
+.goal p { color: var(--stone-light); font-size: .9rem; margin-top: .8rem; }
 .give-direct { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid rgba(184,137,42,.2); }
 .give-direct h2 { font: 700 clamp(1.5rem, 3.5vw, 2.2rem) 'Playfair Display', serif; color: var(--cream); margin: .4rem 0 .8rem; max-width: 40rem; }
 .give-direct-sub { color: var(--stone-light); line-height: 1.7; max-width: 44rem; margin-bottom: 2rem; }

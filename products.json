@@ -4,7 +4,7 @@
     "at_least": true,
     "ministry": "",
     "gifts": [],
-    "partners_pending": [
+    "partners": [
       {
         "name": "Wycliffe Bible Translators",
         "cause": "Bible translation",
@@ -35,7 +35,8 @@
         "what": "A Christian engineering nonprofit building safe water systems for communities that don’t have clean water.",
         "link": "https://watermission.org/join-us/give"
       }
-    ]
+    ],
+    "goal": 100
   },
   "products": [
     {
