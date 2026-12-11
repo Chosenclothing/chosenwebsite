@@ -872,6 +872,42 @@
           "link": "https://buy.stripe.com/28E28rbu38iz2n13Ms6EU1g"
         }
       ]
+    },
+    {
+      "slug": "press-toward-the-mark-hoodie",
+      "name": "Press Toward the Mark Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "I press toward the mark for the prize of the high calling of God in Christ Jesus.",
+      "reference": "Philippians 3:14",
+      "collection": "Press Toward the Mark Collection",
+      "collection_note": "From Philippians 3:14",
+      "card_side": "back",
+      "order": 23,
+      "added": "2026-12-11",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "press-toward-the-mark-hoodie-black-front.jpg",
+          "back": "press-toward-the-mark-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/6oUbJ12XxcyP9Pt96M6EU1h"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "press-toward-the-mark-hoodie-grey-front.jpg",
+          "back": "press-toward-the-mark-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/fZudR91TtcyPbXB1Ek6EU1i"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "press-toward-the-mark-hoodie-coffee-front.jpg",
+          "back": "press-toward-the-mark-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/8x25kDgOndCT0eT96M6EU1j"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship"
