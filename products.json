@@ -584,6 +584,42 @@
           "link": "https://buy.stripe.com/28EbJ155F9mDf9N4Qw6EU0V"
         }
       ]
+    },
+    {
+      "slug": "the-light-shines",
+      "name": "The Light Shines Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "The light shines in the darkness, and the darkness hasn’t overcome it.",
+      "reference": "John 1:5",
+      "collection": "The Light Shines Collection",
+      "collection_note": "From John 1:5",
+      "card_side": "back",
+      "order": 15,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "the-light-shines-black-front.jpg",
+          "back": "the-light-shines-black-back.jpg",
+          "link": "https://buy.stripe.com/6oUbJ1dCb6ar9Pter66EU0W"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "the-light-shines-coffee-front.jpg",
+          "back": "the-light-shines-coffee-back.jpg",
+          "link": "https://buy.stripe.com/eVqaEX2XxbuL3r53Ms6EU0X"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "the-light-shines-grey-front.jpg",
+          "back": "the-light-shines-grey-back.jpg",
+          "link": "https://buy.stripe.com/00w4gzfKj56n0eT6YE6EU0Y"
+        }
+      ]
     }
   ]
 }
