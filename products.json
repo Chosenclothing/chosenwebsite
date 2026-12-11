@@ -728,6 +728,42 @@
           "link": "https://buy.stripe.com/6oU4gzcy79mD9Pt4Qw6EU0S"
         }
       ]
+    },
+    {
+      "slug": "arise-shine-hoodie",
+      "name": "Arise, Shine Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+      "reference": "Isaiah 60:1",
+      "collection": "Arise, Shine Collection",
+      "collection_note": "From Isaiah 60:1",
+      "card_side": "back",
+      "order": 19,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "arise-shine-hoodie-black-front.jpg",
+          "back": "arise-shine-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa4gz9lVfL1bXB3Ms6EU0y"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "arise-shine-hoodie-coffee-front.jpg",
+          "back": "arise-shine-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/fZu00jbu32Yf9Pter66EU0z"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "arise-shine-hoodie-cream-front.jpg",
+          "back": "arise-shine-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/6oUfZhgOn6arbXB3Ms6EU0A"
+        }
+      ]
     }
   ]
 }
