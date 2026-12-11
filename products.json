@@ -512,6 +512,42 @@
           "link": "https://buy.stripe.com/cNi4gz0PpdCT4v92Io6EU0J"
         }
       ]
+    },
+    {
+      "slug": "wonderful-hoodie",
+      "name": "Wonderful Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "reference": "Isaiah 9:6",
+      "collection": "Wonderful Collection",
+      "collection_note": "From Isaiah 9:6",
+      "card_side": "back",
+      "order": 13,
+      "added": "2026-12-06",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "wonderful-hoodie-black-front.jpg",
+          "back": "wonderful-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/8x27sLdCb42j5zd1Ek6EU12"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "wonderful-hoodie-coffee-front.jpg",
+          "back": "wonderful-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/cNidR92Xx6ar2n196M6EU13"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "wonderful-hoodie-navy-front.jpg",
+          "back": "wonderful-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/dRm5kDcy70Q71iX1Ek6EU14"
+        }
+      ]
     }
   ]
 }
