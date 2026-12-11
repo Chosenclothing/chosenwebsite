@@ -548,6 +548,42 @@
           "link": "https://buy.stripe.com/dRm5kDcy70Q71iX1Ek6EU14"
         }
       ]
+    },
+    {
+      "slug": "glory-in-the-highest-hoodie",
+      "name": "Glory in the Highest Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "Glory to God in the highest, and on earth peace, good will toward men.",
+      "reference": "Luke 2:14",
+      "collection": "Glory in the Highest Collection",
+      "collection_note": "From Luke 2:14",
+      "card_side": "back",
+      "order": 14,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "glory-in-the-highest-hoodie-black-front.jpg",
+          "back": "glory-in-the-highest-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/3cI14n2XxeGX3r54Qw6EU0T"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "glory-in-the-highest-hoodie-navy-front.jpg",
+          "back": "glory-in-the-highest-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/6oUbJ11TteGX7Hl1Ek6EU0U"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "glory-in-the-highest-hoodie-cream-front.jpg",
+          "back": "glory-in-the-highest-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/28EbJ155F9mDf9N4Qw6EU0V"
+        }
+      ]
     }
   ]
 }
