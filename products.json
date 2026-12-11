@@ -620,6 +620,42 @@
           "link": "https://buy.stripe.com/00w4gzfKj56n0eT6YE6EU0Y"
         }
       ]
+    },
+    {
+      "slug": "new-creation",
+      "name": "New Creation Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+      "reference": "2 Corinthians 5:17",
+      "collection": "New Creation Collection",
+      "collection_note": "From 2 Corinthians 5:17",
+      "card_side": "back",
+      "order": 16,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "new-creation-black-front.jpg",
+          "back": "new-creation-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa5kD7dNgP52n182I6EU0Z"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "new-creation-cream-front.jpg",
+          "back": "new-creation-cream-back.jpg",
+          "link": "https://buy.stripe.com/eVq3cvgOn6are5JaaQ6EU10"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "new-creation-navy-front.jpg",
+          "back": "new-creation-navy-back.jpg",
+          "link": "https://buy.stripe.com/bJe8wPcy7dCT6DhciY6EU11"
+        }
+      ]
     }
   ]
 }
