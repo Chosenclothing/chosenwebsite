@@ -440,6 +440,42 @@
           "link": "https://buy.stripe.com/5kQ00jbu39mD8Lp0Ag6EU1d"
         }
       ]
+    },
+    {
+      "slug": "by-grace-through-faith",
+      "name": "By Grace Through Faith Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "By grace through faith",
+      "reference": "Ephesians 2:8",
+      "collection": "By Grace Through Faith Collection",
+      "collection_note": "From Ephesians 2:8",
+      "card_side": "back",
+      "order": 11,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "by-grace-through-faith-black-front.jpg",
+          "back": "by-grace-through-faith-black-back.jpg",
+          "link": "https://buy.stripe.com/eVq4gz2XxeGX8LpaaQ6EU0K"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "by-grace-through-faith-coffee-front.jpg",
+          "back": "by-grace-through-faith-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRmeVdfKj42j3r5gze6EU0L"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "by-grace-through-faith-cream-front.jpg",
+          "back": "by-grace-through-faith-cream-back.jpg",
+          "link": "https://buy.stripe.com/eVq00j1TteGXbXBciY6EU0M"
+        }
+      ]
     }
   ]
 }
