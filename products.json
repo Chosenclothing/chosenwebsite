@@ -476,6 +476,42 @@
           "link": "https://buy.stripe.com/eVq00j1TteGXbXBciY6EU0M"
         }
       ]
+    },
+    {
+      "slug": "chest-cross-front-only",
+      "name": "Chest Cross (front only) Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.",
+      "reference": "Galatians 6:14",
+      "collection": "Chest Cross (front only) Collection",
+      "collection_note": "From Galatians 6:14",
+      "card_side": "back",
+      "order": 12,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "chest-cross-front-only-black-front.jpg",
+          "back": "chest-cross-front-only-black-back.jpg",
+          "link": "https://buy.stripe.com/fZu00japZbuL4v9er66EU0H"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "chest-cross-front-only-coffee-front.jpg",
+          "back": "chest-cross-front-only-coffee-back.jpg",
+          "link": "https://buy.stripe.com/7sY6oHbu3gP5aTx82I6EU0I"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "chest-cross-front-only-cream-front.jpg",
+          "back": "chest-cross-front-only-cream-back.jpg",
+          "link": "https://buy.stripe.com/cNi4gz0PpdCT4v92Io6EU0J"
+        }
+      ]
     }
   ]
 }
