@@ -692,6 +692,42 @@
           "link": "https://buy.stripe.com/28EaEX7dN7ev3r596M6EU0P"
         }
       ]
+    },
+    {
+      "slug": "new-every-morning",
+      "name": "New Every Morning Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "They are new every morning: great is thy faithfulness.",
+      "reference": "Lamentations 3:23",
+      "collection": "New Every Morning Collection",
+      "collection_note": "From Lamentations 3:23",
+      "card_side": "back",
+      "order": 18,
+      "added": "2026-12-08",
+      "colors": [
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "new-every-morning-cream-front.jpg",
+          "back": "new-every-morning-cream-back.jpg",
+          "link": "https://buy.stripe.com/fZucN5fKj1Ub7Hl4Qw6EU0Q"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "new-every-morning-coffee-front.jpg",
+          "back": "new-every-morning-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRm7sLgOnbuLaTx6YE6EU0R"
+        },
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "new-every-morning-black-front.jpg",
+          "back": "new-every-morning-black-back.jpg",
+          "link": "https://buy.stripe.com/6oU4gzcy79mD9Pt4Qw6EU0S"
+        }
+      ]
     }
   ]
 }
