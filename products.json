@@ -368,6 +368,42 @@
           "link": "https://buy.stripe.com/7sYeVd0Pp6arf9Nfva6EU17"
         }
       ]
+    },
+    {
+      "slug": "emmanuel",
+      "name": "Emmanuel Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+      "reference": "Matthew 1:23",
+      "collection": "Emmanuel Collection",
+      "collection_note": "From Matthew 1:23",
+      "card_side": "back",
+      "order": 9,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "emmanuel-black-front.jpg",
+          "back": "emmanuel-black-back.jpg",
+          "link": "https://buy.stripe.com/14A14neGfaqH1iXbeU6EU18"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "emmanuel-coffee-front.jpg",
+          "back": "emmanuel-coffee-back.jpg",
+          "link": "https://buy.stripe.com/fZu00jfKj9mDaTx4Qw6EU19"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "emmanuel-navy-front.jpg",
+          "back": "emmanuel-navy-back.jpg",
+          "link": "https://buy.stripe.com/9B69AT9lVgP5f9N6YE6EU1a"
+        }
+      ]
     }
   ]
 }
