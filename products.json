@@ -764,6 +764,42 @@
           "link": "https://buy.stripe.com/6oUfZhgOn6arbXB3Ms6EU0A"
         }
       ]
+    },
+    {
+      "slug": "nothing-impossible",
+      "name": "Nothing Impossible Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "For with God nothing shall be impossible.",
+      "reference": "Luke 1:37",
+      "collection": "Nothing Impossible Collection",
+      "collection_note": "From Luke 1:37",
+      "card_side": "back",
+      "order": 20,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "nothing-impossible-black-front.jpg",
+          "back": "nothing-impossible-black-back.jpg",
+          "link": "https://buy.stripe.com/14A6oH55FfL14v93Ms6EU0B"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "nothing-impossible-cream-front.jpg",
+          "back": "nothing-impossible-cream-back.jpg",
+          "link": "https://buy.stripe.com/8x214n7dN2Yfe5Jdn26EU0C"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "nothing-impossible-navy-front.jpg",
+          "back": "nothing-impossible-navy-back.jpg",
+          "link": "https://buy.stripe.com/14A9AT9lVdCT0eTciY6EU0D"
+        }
+      ]
     }
   ]
 }
