@@ -335,12 +335,12 @@
     },
     {
       "slug": "chosen-flagship",
-      "name": "CHOSEN (flagship) Tee",
+      "name": "CHOSEN Tee",
       "type": "tee",
       "price": 45,
       "verse": "A chosen people",
       "reference": "1 Peter 2:9",
-      "collection": "CHOSEN (flagship) Collection",
+      "collection": "CHOSEN Collection",
       "collection_note": "From 1 Peter 2:9",
       "card_side": "back",
       "order": 8,
@@ -479,14 +479,14 @@
     },
     {
       "slug": "chest-cross-front-only",
-      "name": "Chest Cross (front only) Tee",
+      "name": "Chest Cross Tee",
       "type": "tee",
       "price": 45,
       "verse": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.",
       "reference": "Galatians 6:14",
-      "collection": "Chest Cross (front only) Collection",
+      "collection": "Chest Cross Collection",
       "collection_note": "From Galatians 6:14",
-      "card_side": "back",
+      "card_side": "front",
       "order": 12,
       "added": "2026-11-14",
       "colors": [
@@ -837,5 +837,6 @@
         }
       ]
     }
-  ]
+  ],
+  "featured": "chosen-flagship"
 }
