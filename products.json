@@ -404,6 +404,42 @@
           "link": "https://buy.stripe.com/9B69AT9lVgP5f9N6YE6EU1a"
         }
       ]
+    },
+    {
+      "slug": "i-will-fear-no-evil",
+      "name": "I Will Fear No Evil Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "I Will Fear No Evil Collection",
+      "collection_note": "From Psalm 23:4",
+      "card_side": "back",
+      "order": 10,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "i-will-fear-no-evil-black-front.jpg",
+          "back": "i-will-fear-no-evil-black-back.jpg",
+          "link": "https://buy.stripe.com/fZu14neGf7ev6Dh4Qw6EU1b"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "i-will-fear-no-evil-coffee-front.jpg",
+          "back": "i-will-fear-no-evil-coffee-back.jpg",
+          "link": "https://buy.stripe.com/28E3cv69JfL1aTx5UA6EU1c"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "i-will-fear-no-evil-grey-front.jpg",
+          "back": "i-will-fear-no-evil-grey-back.jpg",
+          "link": "https://buy.stripe.com/5kQ00jbu39mD8Lp0Ag6EU1d"
+        }
+      ]
     }
   ]
 }
