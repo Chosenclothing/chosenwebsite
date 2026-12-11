@@ -332,6 +332,42 @@
           "link": "https://buy.stripe.com/4gM4gzapZ9mD3r55UA6EU0x"
         }
       ]
+    },
+    {
+      "slug": "chosen-flagship",
+      "name": "CHOSEN (flagship) Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "A chosen people",
+      "reference": "1 Peter 2:9",
+      "collection": "CHOSEN (flagship) Collection",
+      "collection_note": "From 1 Peter 2:9",
+      "card_side": "back",
+      "order": 8,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "chosen-flagship-black-front.jpg",
+          "back": "chosen-flagship-black-back.jpg",
+          "link": "https://buy.stripe.com/4gM28r9lVfL10eT2Io6EU15"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "chosen-flagship-coffee-front.jpg",
+          "back": "chosen-flagship-coffee-back.jpg",
+          "link": "https://buy.stripe.com/4gM9AT9lVfL1d1F82I6EU16"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "chosen-flagship-cream-front.jpg",
+          "back": "chosen-flagship-cream-back.jpg",
+          "link": "https://buy.stripe.com/7sYeVd0Pp6arf9Nfva6EU17"
+        }
+      ]
     }
   ]
 }
