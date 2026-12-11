@@ -47,9 +47,16 @@ main { display: block; }
 .shop-card { position: relative; }
 .sc-tag { position: absolute; top: .6rem; left: .6rem; z-index: 1; background: var(--gold); color: var(--charcoal); font: 700 .68rem 'Barlow Condensed', sans-serif; letter-spacing: .16em; text-transform: uppercase; padding: .25rem .55rem; }
 .sc-meta { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: 0 .9rem .9rem; margin-top: -.4rem; }
-.sc-ref { font-size: .78rem; color: var(--stone); }
-.sc-dots { display: flex; gap: 4px; }
-.sc-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--dot); border: 1px solid rgba(255,255,255,.25); }
+.sc-ref { display: block; font-size: .78rem; color: var(--stone); padding: 0 .9rem .5rem; margin-top: -.5rem; }
+.shop-card .sc-link { display: block; color: inherit; text-decoration: none; }
+.shop-card:focus-within { border-color: var(--gold); }
+.sc-color { font-size: .78rem; color: var(--stone); letter-spacing: .04em; }
+.sc-dots { display: flex; gap: 2px; margin-right: -6px; }
+.sc-dot { width: 32px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; -webkit-tap-highlight-color: transparent; }
+.sc-dot::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--dot); border: 1px solid rgba(255,255,255,.3); transition: transform .15s, box-shadow .15s; }
+.sc-dot:hover::before { transform: scale(1.12); }
+.sc-dot.active::before { box-shadow: 0 0 0 2px var(--charcoal, #14110e), 0 0 0 3.5px var(--gold); }
+.sc-dot:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; border-radius: 50%; }
 .row-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 1.4rem; }
 .row-head h2 { margin: .3rem 0 0 !important; }
 .see-all { font: 600 .82rem 'Barlow Condensed', sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-light); text-decoration: none; white-space: nowrap; }
@@ -123,7 +130,10 @@ main { display: block; }
   .give-cards { grid-template-columns: 1fr 1fr; gap: .75rem; }
   .give-card b { font-size: 1.8rem; }
   .sc-meta { padding: 0 .7rem .7rem; }
-  .sc-ref { font-size: .72rem; }
+  .sc-color { font-size: .72rem; }
+  .sc-ref { padding: 0 .7rem .35rem; font-size: .72rem; }
+  .sc-dot { width: 30px; height: 30px; }
+  .sc-dot::before { width: 16px; height: 16px; }
 }
 @media (max-width: 520px) {
   .coll-grid { grid-template-columns: 1fr; }

@@ -169,6 +169,36 @@
     var vEl = card.querySelector('.viewer');
     if (vEl && vEl._viewer && !reduce) vEl._viewer.spin();
   });
+  /* ───────── shop cards: color dots swap the photo before you open the shirt ───────── */
+  function pickCardColor(dot) {
+    var card = dot.closest('[data-card]');
+    if (!card) return;
+    card.querySelectorAll('.sc-dot').forEach(function (d) { d.classList.remove('active'); d.setAttribute('aria-pressed', 'false'); });
+    dot.classList.add('active'); dot.setAttribute('aria-pressed', 'true');
+    var img = card.querySelector('.sc-link img'), link = card.querySelector('.sc-link'), color = dot.getAttribute('data-color');
+    img.src = dot.getAttribute('data-img');
+    img.alt = img.alt.replace(/ in .*$/, '') + ' in ' + color;
+    card.querySelector('.sc-color').textContent = color;
+    link.href = link.getAttribute('href').split('?')[0] + '?color=' + encodeURIComponent(color);
+  }
+  document.addEventListener('click', function (e) {
+    var dot = e.target.closest ? e.target.closest('.sc-dot') : null;
+    if (dot) { e.preventDefault(); pickCardColor(dot); }
+  });
+  /* on a computer, pointing at a card loads its other colors so switching is instant */
+  document.addEventListener('pointerover', function (e) {
+    var card = e.target.closest ? e.target.closest('[data-card]') : null;
+    if (!card || card._warm) return;
+    card._warm = true;
+    card.querySelectorAll('.sc-dot').forEach(function (d) { new Image().src = d.getAttribute('data-img'); });
+  });
+  /* product page opened from a card with ?color=Coffee: start on that color */
+  (function () {
+    var want = new URLSearchParams(location.search).get('color');
+    if (!want) return;
+    var dot = document.querySelector('.showcase .color-dot[data-color="' + want.replace(/["\\]/g, '') + '"]');
+    if (dot && !dot.classList.contains('active')) dot.click();
+  })();
   /* warm the cache for a product's other colors once the page is idle */
   window.addEventListener('load', function () {
     setTimeout(function () {
