@@ -836,6 +836,42 @@
           "link": "https://buy.stripe.com/eVq8wP0PpgP5d1F6YE6EU0G"
         }
       ]
+    },
+    {
+      "slug": "light-of-the-world",
+      "name": "Light of the World Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+      "reference": "John 8:12",
+      "collection": "Light of the World Collection",
+      "collection_note": "From John 8:12",
+      "card_side": "back",
+      "order": 22,
+      "added": "2026-12-11",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "light-of-the-world-black-front.jpg",
+          "back": "light-of-the-world-black-back.jpg",
+          "link": "https://buy.stripe.com/6oU9AT7dNgP50eT2Io6EU1e"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "light-of-the-world-grey-front.jpg",
+          "back": "light-of-the-world-grey-back.jpg",
+          "link": "https://buy.stripe.com/aFa8wPapZfL1aTxbeU6EU1f"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "light-of-the-world-cream-front.jpg",
+          "back": "light-of-the-world-cream-back.jpg",
+          "link": "https://buy.stripe.com/28E28rbu38iz2n13Ms6EU1g"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship"
