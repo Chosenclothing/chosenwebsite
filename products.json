@@ -800,6 +800,42 @@
           "link": "https://buy.stripe.com/14A9AT9lVdCT0eTciY6EU0D"
         }
       ]
+    },
+    {
+      "slug": "be-strong-and-courageous-hoodie",
+      "name": "Be Strong and Courageous Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”",
+      "reference": "Joshua 1:9",
+      "collection": "Be Strong and Courageous Collection",
+      "collection_note": "From Joshua 1:9",
+      "card_side": "back",
+      "order": 21,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "be-strong-and-courageous-hoodie-black-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/7sY4gzbu37ev8Lp6YE6EU0E"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "be-strong-and-courageous-hoodie-grey-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/6oU8wP69JfL1gdR4Qw6EU0F"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "be-strong-and-courageous-hoodie-navy-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/eVq8wP0PpgP5d1F6YE6EU0G"
+        }
+      ]
     }
   ]
 }
