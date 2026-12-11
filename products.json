@@ -656,6 +656,42 @@
           "link": "https://buy.stripe.com/bJe8wPcy7dCT6DhciY6EU11"
         }
       ]
+    },
+    {
+      "slug": "a-savior-hoodie",
+      "name": "A Savior Hoodie",
+      "type": "hoodie",
+      "price": 60,
+      "verse": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+      "reference": "Luke 2:11",
+      "collection": "A Savior Collection",
+      "collection_note": "From Luke 2:11",
+      "card_side": "back",
+      "order": 17,
+      "added": "2026-12-08",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "a-savior-hoodie-black-front.jpg",
+          "back": "a-savior-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/fZudR97dN2Yf6Dhgze6EU0N"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "a-savior-hoodie-coffee-front.jpg",
+          "back": "a-savior-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRmcN5bu36ar6Dher66EU0O"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "a-savior-hoodie-cream-front.jpg",
+          "back": "a-savior-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/28EaEX7dN7ev3r596M6EU0P"
+        }
+      ]
     }
   ]
 }
