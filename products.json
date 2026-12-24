@@ -1182,6 +1182,42 @@
           "link": "https://buy.stripe.com/28E9AT9lVcyP8Lpfva6EU23"
         }
       ]
+    },
+    {
+      "slug": "so-loved-the-world-hoodie",
+      "name": "So Loved the World Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+      "reference": "John 3:16",
+      "collection": "So Loved the World Collection",
+      "collection_note": "From John 3:16",
+      "card_side": "back",
+      "order": 31,
+      "added": "2026-12-13",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "so-loved-the-world-hoodie-black-front.jpg",
+          "back": "so-loved-the-world-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/14A7sLdCb56naTxaaQ6EU24"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "so-loved-the-world-hoodie-coffee-front.jpg",
+          "back": "so-loved-the-world-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/9B6bJ10PpbuL4v96YE6EU25"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "so-loved-the-world-hoodie-navy-front.jpg",
+          "back": "so-loved-the-world-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/9B69AT41BbuLe5Jgze6EU26"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
