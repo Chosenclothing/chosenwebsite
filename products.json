@@ -1110,6 +1110,42 @@
           "link": "https://buy.stripe.com/3cI3cv8hRdCT1iXfva6EU1X"
         }
       ]
+    },
+    {
+      "slug": "in-him-was-life-hoodie",
+      "name": "In Him Was Life Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "In him was life; and the life was the light of men.",
+      "reference": "John 1:4",
+      "collection": "In Him Was Life Collection",
+      "collection_note": "From John 1:4",
+      "card_side": "back",
+      "order": 29,
+      "added": "2026-12-18",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "in-him-was-life-hoodie-black-front.jpg",
+          "back": "in-him-was-life-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/cNi3cvfKjfL10eTaaQ6EU1Y"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "in-him-was-life-hoodie-grey-front.jpg",
+          "back": "in-him-was-life-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/3cIaEXfKj56n5zdaaQ6EU1Z"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "in-him-was-life-hoodie-navy-front.jpg",
+          "back": "in-him-was-life-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/28E14n8hRgP5f9N96M6EU20"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
