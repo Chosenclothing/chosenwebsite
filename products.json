@@ -1254,6 +1254,42 @@
           "link": "https://buy.stripe.com/6oUbJ19lVgP51iXaaQ6EU29"
         }
       ]
+    },
+    {
+      "slug": "perfect-peace-hoodie",
+      "name": "Perfect Peace Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+      "reference": "Isaiah 26:3",
+      "collection": "Perfect Peace Collection",
+      "collection_note": "From Isaiah 26:3",
+      "card_side": "back",
+      "order": 33,
+      "added": "2026-12-18",
+      "colors": [
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "perfect-peace-hoodie-grey-front.jpg",
+          "back": "perfect-peace-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/cNidR9eGf2Yf6Dh6YE6EU2a"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "perfect-peace-hoodie-navy-front.jpg",
+          "back": "perfect-peace-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/28EdR969JdCTe5J4Qw6EU2b"
+        },
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "perfect-peace-hoodie-black-front.jpg",
+          "back": "perfect-peace-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/00w9ATeGfeGX9Pt0Ag6EU2c"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
