@@ -966,6 +966,42 @@
           "link": "https://buy.stripe.com/8x24gz55F2Yf8Lp96M6EU1L"
         }
       ]
+    },
+    {
+      "slug": "through-christ-hoodie",
+      "name": "Through Christ Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "I can do all things through Christ which strengtheneth me.",
+      "reference": "Philippians 4:13",
+      "collection": "Through Christ Collection",
+      "collection_note": "From Philippians 4:13",
+      "card_side": "back",
+      "order": 25,
+      "added": "2026-12-19",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "through-christ-hoodie-black-front.jpg",
+          "back": "through-christ-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/cNieVd7dNeGX7Hler66EU1M"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "through-christ-hoodie-coffee-front.jpg",
+          "back": "through-christ-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRmaEX69J1Ubd1FbeU6EU1N"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "through-christ-hoodie-navy-front.jpg",
+          "back": "through-christ-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/3cI6oHbu36ar1iX1Ek6EU1O"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
