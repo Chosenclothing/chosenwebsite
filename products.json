@@ -1218,6 +1218,42 @@
           "link": "https://buy.stripe.com/9B69AT41BbuLe5Jgze6EU26"
         }
       ]
+    },
+    {
+      "slug": "kept-the-faith",
+      "name": "Kept the Faith Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "I have fought a good fight, I have finished my course, I have kept the faith:",
+      "reference": "2 Timothy 4:7",
+      "collection": "Kept the Faith Collection",
+      "collection_note": "From 2 Timothy 4:7",
+      "card_side": "back",
+      "order": 32,
+      "added": "2026-12-15",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "kept-the-faith-black-front.jpg",
+          "back": "kept-the-faith-black-back.jpg",
+          "link": "https://buy.stripe.com/bJe8wP8hR7ev3r596M6EU27"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "kept-the-faith-grey-front.jpg",
+          "back": "kept-the-faith-grey-back.jpg",
+          "link": "https://buy.stripe.com/3cIeVd7dN9mD1iX1Ek6EU28"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "kept-the-faith-coffee-front.jpg",
+          "back": "kept-the-faith-coffee-back.jpg",
+          "link": "https://buy.stripe.com/6oUbJ19lVgP51iXaaQ6EU29"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
