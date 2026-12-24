@@ -1002,6 +1002,42 @@
           "link": "https://buy.stripe.com/3cI6oHbu36ar1iX1Ek6EU1O"
         }
       ]
+    },
+    {
+      "slug": "i-have-overcome",
+      "name": "I Have Overcome Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.",
+      "reference": "John 16:33",
+      "collection": "I Have Overcome Collection",
+      "collection_note": "From John 16:33",
+      "card_side": "back",
+      "order": 26,
+      "added": "2026-12-19",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "i-have-overcome-black-front.jpg",
+          "back": "i-have-overcome-black-back.jpg",
+          "link": "https://buy.stripe.com/9B64gzapZbuL9Ptdn26EU1P"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "i-have-overcome-grey-front.jpg",
+          "back": "i-have-overcome-grey-back.jpg",
+          "link": "https://buy.stripe.com/dRm00j55FgP53r54Qw6EU1Q"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "i-have-overcome-coffee-front.jpg",
+          "back": "i-have-overcome-coffee-back.jpg",
+          "link": "https://buy.stripe.com/6oU6oHgOndCTd1F1Ek6EU1R"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
