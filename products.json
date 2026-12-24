@@ -1074,6 +1074,42 @@
           "link": "https://buy.stripe.com/8x28wPcy7dCT1iXbeU6EU1U"
         }
       ]
+    },
+    {
+      "slug": "my-spirit-hath-rejoiced",
+      "name": "My Spirit Hath Rejoiced Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "And my spirit hath rejoiced in God my Saviour.",
+      "reference": "Luke 1:47",
+      "collection": "My Spirit Hath Rejoiced Collection",
+      "collection_note": "From Luke 1:47",
+      "card_side": "back",
+      "order": 28,
+      "added": "2026-12-18",
+      "colors": [
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "my-spirit-hath-rejoiced-cream-front.jpg",
+          "back": "my-spirit-hath-rejoiced-cream-back.jpg",
+          "link": "https://buy.stripe.com/14AfZheGf0Q7bXB0Ag6EU1V"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "my-spirit-hath-rejoiced-coffee-front.jpg",
+          "back": "my-spirit-hath-rejoiced-coffee-back.jpg",
+          "link": "https://buy.stripe.com/14AfZhcy7fL18LpaaQ6EU1W"
+        },
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "my-spirit-hath-rejoiced-black-front.jpg",
+          "back": "my-spirit-hath-rejoiced-black-back.jpg",
+          "link": "https://buy.stripe.com/3cI3cv8hRdCT1iXfva6EU1X"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
