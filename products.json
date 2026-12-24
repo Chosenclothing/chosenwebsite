@@ -1,968 +1,1004 @@
 {
- "giving": {
-  "percent": 10,
-  "at_least": true,
-  "ministry": "",
-  "gifts": [],
-  "partners": [
-   {
-    "name": "Wycliffe Bible Translators",
-    "cause": "Bible translation",
-    "what": "Translates the Bible into languages that don’t have it yet, so people can read God’s Word in their own language.",
-    "link": "https://www.wycliffe.org/donate"
-   },
-   {
-    "name": "Compassion International",
-    "cause": "Children in poverty",
-    "what": "Sponsors children in poverty through local churches, with food, school, health care and the gospel.",
-    "link": "https://www.compassion.com/sponsor-a-child/"
-   },
-   {
-    "name": "Samaritan’s Purse",
-    "cause": "Disaster relief",
-    "what": "Brings emergency help like food, clean water, shelter and medicine to people hit by war, disaster and disease, in Jesus’ name.",
-    "link": "https://www.samaritanspurse.org/our-ministry/donate-online/"
-   },
-   {
-    "name": "Open Doors",
-    "cause": "Persecuted Christians",
-    "what": "Stands with Christians who are persecuted for their faith, with Bibles, training and practical help.",
-    "link": "https://www.opendoorsus.org/donatenow"
-   },
-   {
-    "name": "Water Mission",
-    "cause": "Clean water",
-    "what": "A Christian engineering nonprofit building safe water systems for communities that don’t have clean water.",
-    "link": "https://watermission.org/join-us/give"
-   }
+  "giving": {
+    "percent": 10,
+    "at_least": true,
+    "ministry": "",
+    "gifts": [],
+    "partners": [
+      {
+        "name": "Wycliffe Bible Translators",
+        "cause": "Bible translation",
+        "what": "Translates the Bible into languages that don’t have it yet, so people can read God’s Word in their own language.",
+        "link": "https://www.wycliffe.org/donate"
+      },
+      {
+        "name": "Compassion International",
+        "cause": "Children in poverty",
+        "what": "Sponsors children in poverty through local churches, with food, school, health care and the gospel.",
+        "link": "https://www.compassion.com/sponsor-a-child/"
+      },
+      {
+        "name": "Samaritan’s Purse",
+        "cause": "Disaster relief",
+        "what": "Brings emergency help like food, clean water, shelter and medicine to people hit by war, disaster and disease, in Jesus’ name.",
+        "link": "https://www.samaritanspurse.org/our-ministry/donate-online/"
+      },
+      {
+        "name": "Open Doors",
+        "cause": "Persecuted Christians",
+        "what": "Stands with Christians who are persecuted for their faith, with Bibles, training and practical help.",
+        "link": "https://www.opendoorsus.org/donatenow"
+      },
+      {
+        "name": "Water Mission",
+        "cause": "Clean water",
+        "what": "A Christian engineering nonprofit building safe water systems for communities that don’t have clean water.",
+        "link": "https://watermission.org/join-us/give"
+      }
+    ],
+    "goal": 100
+  },
+  "products": [
+    {
+      "slug": "psalm-tee",
+      "name": "Psalm 23:4 Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "The Shepherd Collection",
+      "collection_note": "Drop one, from Psalm 23:4",
+      "card_side": "back",
+      "order": 1,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "psalm-tee-black-front.jpg",
+          "back": "psalm-tee-black-back.jpg",
+          "link": "https://buy.stripe.com/4gM8wPgOngP5e5JciY6EU06"
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "psalm-tee-white-front.jpg",
+          "back": "psalm-tee-white-back.jpg",
+          "link": "https://buy.stripe.com/9B63cv55F6ar3r50Ag6EU07"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#1b2a4a",
+          "front": "psalm-tee-navy-front.jpg",
+          "back": "psalm-tee-navy-back.jpg",
+          "link": "https://buy.stripe.com/cNifZhbu3eGX8Lp2Io6EU08"
+        },
+        {
+          "name": "Apricot",
+          "swatch": "#e3a873",
+          "front": "psalm-tee-apricot-front.jpg",
+          "back": "psalm-tee-apricot-back.jpg",
+          "link": "https://buy.stripe.com/14AaEXapZfL13r52Io6EU09"
+        }
+      ]
+    },
+    {
+      "slug": "psalm-hoodie",
+      "name": "Psalm 23:4 Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "The Shepherd Collection",
+      "collection_note": "Drop one, from Psalm 23:4",
+      "card_side": "back",
+      "order": 2,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "psalm-hoodie-black-front.jpg",
+          "back": "psalm-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/5kQ00j8hRgP53r596M6EU1k",
+          "link_70": true
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "psalm-hoodie-white-front.jpg",
+          "back": "psalm-hoodie-white-back.jpg",
+          "link": "https://buy.stripe.com/5kQ6oHgOn6ar0eT96M6EU1l",
+          "link_70": true
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#4a3728",
+          "front": "psalm-hoodie-coffee-front.jpg",
+          "back": "psalm-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/14AcN569J2Yf0eT1Ek6EU1m",
+          "link_70": true
+        },
+        {
+          "name": "Jeans Blue",
+          "swatch": "#3b5a80",
+          "front": "psalm-hoodie-blue-front.jpg",
+          "back": "psalm-hoodie-blue-back.jpg",
+          "link": "https://buy.stripe.com/4gM28rcy7buL9Pt4Qw6EU1n",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "fom-tee",
+      "name": "Fishers of Men Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Follow me, and I will make you fishers of men.",
+      "reference": "Matthew 4:19",
+      "collection": "Fishers of Men Collection",
+      "collection_note": "Drop two, from Matthew 4:19",
+      "card_side": "back",
+      "order": 3,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "fom-tee-black-front.jpg",
+          "back": "fom-tee-black-back.jpg",
+          "link": "https://buy.stripe.com/00wfZh2Xx2Yf8LpaaQ6EU0e"
+        },
+        {
+          "name": "White",
+          "swatch": "#f7f4ee",
+          "front": "fom-tee-white-front.jpg",
+          "back": "fom-tee-white-back.jpg",
+          "link": "https://buy.stripe.com/14A14n7dNbuL8Lp4Qw6EU0f"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#1b2a4a",
+          "front": "fom-tee-navy-front.jpg",
+          "back": "fom-tee-navy-back.jpg",
+          "link": "https://buy.stripe.com/4gMeVd9lVcyP6Dh6YE6EU0g"
+        },
+        {
+          "name": "Sky Blue",
+          "swatch": "#7ec8e3",
+          "front": "fom-tee-blue-front.jpg",
+          "back": "fom-tee-blue-back.jpg",
+          "link": "https://buy.stripe.com/eVq6oHcy756n4v96YE6EU0h"
+        }
+      ]
+    },
+    {
+      "slug": "king-jesus",
+      "name": "King Jesus Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "For he must reign, till he hath put all enemies under his feet.",
+      "reference": "1 Corinthians 15:25",
+      "collection": "King Jesus Collection",
+      "collection_note": "From 1 Corinthians 15:25",
+      "card_side": "front",
+      "order": 4,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "king-jesus-black-front.jpg",
+          "back": "king-jesus-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa4gzapZaqH0eT6YE6EU0i"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "king-jesus-grey-front.jpg",
+          "back": "king-jesus-grey-back.jpg",
+          "link": "https://buy.stripe.com/cNi28rgOn2Yf7HlaaQ6EU0j"
+        }
+      ]
+    },
+    {
+      "slug": "child-of-god",
+      "name": "Child of God Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God.",
+      "reference": "1 John 3:1",
+      "collection": "Child of God Collection",
+      "collection_note": "From 1 John 3:1",
+      "card_side": "back",
+      "order": 5,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "cog-black-front.jpg",
+          "back": "cog-black-back.jpg",
+          "link": "https://buy.stripe.com/bJe14nbu342jaTxdn26EU0q"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "cog-grey-front.jpg",
+          "back": "cog-grey-back.jpg",
+          "link": "https://buy.stripe.com/7sYaEXapZ0Q74v9fva6EU0r"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "cog-coffee-front.jpg",
+          "back": "cog-coffee-back.jpg",
+          "link": "https://buy.stripe.com/28EbJ1dCb2Yf1iX6YE6EU0t"
+        },
+        {
+          "name": "Pink",
+          "swatch": "#e6bec8",
+          "front": "cog-pink-front.jpg",
+          "back": "cog-pink-back.jpg",
+          "link": "https://buy.stripe.com/aFa4gz9lV9mD8Lper66EU0s"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "cog-navy-front.jpg",
+          "back": "cog-navy-back.jpg",
+          "link": "https://buy.stripe.com/dRmdR9fKjdCT7Hl4Qw6EU0u"
+        }
+      ]
+    },
+    {
+      "slug": "amatb",
+      "name": "Ask Me About The Bible Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.",
+      "reference": "Matthew 28:19",
+      "collection": "Ask Me About The Bible Collection",
+      "collection_note": "From Matthew 28:19",
+      "card_side": "back",
+      "order": 6,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "amatb-black-front.jpg",
+          "back": "amatb-black-back.jpg",
+          "link": "https://buy.stripe.com/8x2aEX55F0Q71iX82I6EU0l"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "amatb-grey-front.jpg",
+          "back": "amatb-grey-back.jpg",
+          "link": "https://buy.stripe.com/5kQfZhfKj7ev2n1gze6EU0m"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "amatb-coffee-front.jpg",
+          "back": "amatb-coffee-back.jpg",
+          "link": "https://buy.stripe.com/00wdR92XxeGXgdR4Qw6EU0o"
+        },
+        {
+          "name": "Pink",
+          "swatch": "#e6bec8",
+          "front": "amatb-pink-front.jpg",
+          "back": "amatb-pink-back.jpg",
+          "link": "https://buy.stripe.com/bJedR9bu30Q78Lper66EU0n"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "amatb-navy-front.jpg",
+          "back": "amatb-navy-back.jpg",
+          "link": "https://buy.stripe.com/aFacN5apZ1Ub9Pt82I6EU0p"
+        }
+      ]
+    },
+    {
+      "slug": "be-still",
+      "name": "Be Still Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Be still, and know that I am God",
+      "reference": "Psalm 46:10",
+      "collection": "Be Still Collection",
+      "collection_note": "From Psalm 46:10",
+      "card_side": "back",
+      "order": 7,
+      "added": "",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "be-still-black-front.jpg",
+          "back": "be-still-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa7sLeGf0Q73r5fva6EU0v"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "be-still-coffee-front.jpg",
+          "back": "be-still-coffee-back.jpg",
+          "link": "https://buy.stripe.com/8x2aEX41BaqHe5JbeU6EU0w"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "be-still-cream-front.jpg",
+          "back": "be-still-cream-back.jpg",
+          "link": "https://buy.stripe.com/4gM4gzapZ9mD3r55UA6EU0x"
+        }
+      ]
+    },
+    {
+      "slug": "chosen-flagship",
+      "name": "CHOSEN Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "A chosen people",
+      "reference": "1 Peter 2:9",
+      "collection": "CHOSEN Collection",
+      "collection_note": "From 1 Peter 2:9",
+      "card_side": "back",
+      "order": 8,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "chosen-flagship-black-front.jpg",
+          "back": "chosen-flagship-black-back.jpg",
+          "link": "https://buy.stripe.com/4gM28r9lVfL10eT2Io6EU15"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "chosen-flagship-coffee-front.jpg",
+          "back": "chosen-flagship-coffee-back.jpg",
+          "link": "https://buy.stripe.com/4gM9AT9lVfL1d1F82I6EU16"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "chosen-flagship-cream-front.jpg",
+          "back": "chosen-flagship-cream-back.jpg",
+          "link": "https://buy.stripe.com/7sYeVd0Pp6arf9Nfva6EU17"
+        }
+      ]
+    },
+    {
+      "slug": "emmanuel",
+      "name": "Emmanuel Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+      "reference": "Matthew 1:23",
+      "collection": "Emmanuel Collection",
+      "collection_note": "From Matthew 1:23",
+      "card_side": "back",
+      "order": 9,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "emmanuel-black-front.jpg",
+          "back": "emmanuel-black-back.jpg",
+          "link": "https://buy.stripe.com/14A14neGfaqH1iXbeU6EU18"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "emmanuel-coffee-front.jpg",
+          "back": "emmanuel-coffee-back.jpg",
+          "link": "https://buy.stripe.com/fZu00jfKj9mDaTx4Qw6EU19"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "emmanuel-navy-front.jpg",
+          "back": "emmanuel-navy-back.jpg",
+          "link": "https://buy.stripe.com/9B69AT9lVgP5f9N6YE6EU1a"
+        }
+      ]
+    },
+    {
+      "slug": "i-will-fear-no-evil",
+      "name": "I Will Fear No Evil Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+      "reference": "Psalm 23:4",
+      "collection": "I Will Fear No Evil Collection",
+      "collection_note": "From Psalm 23:4",
+      "card_side": "back",
+      "order": 10,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "i-will-fear-no-evil-black-front.jpg",
+          "back": "i-will-fear-no-evil-black-back.jpg",
+          "link": "https://buy.stripe.com/fZu14neGf7ev6Dh4Qw6EU1b"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "i-will-fear-no-evil-coffee-front.jpg",
+          "back": "i-will-fear-no-evil-coffee-back.jpg",
+          "link": "https://buy.stripe.com/28E3cv69JfL1aTx5UA6EU1c"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "i-will-fear-no-evil-grey-front.jpg",
+          "back": "i-will-fear-no-evil-grey-back.jpg",
+          "link": "https://buy.stripe.com/5kQ00jbu39mD8Lp0Ag6EU1d"
+        }
+      ]
+    },
+    {
+      "slug": "by-grace-through-faith",
+      "name": "By Grace Through Faith Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "By grace through faith",
+      "reference": "Ephesians 2:8",
+      "collection": "By Grace Through Faith Collection",
+      "collection_note": "From Ephesians 2:8",
+      "card_side": "back",
+      "order": 11,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "by-grace-through-faith-black-front.jpg",
+          "back": "by-grace-through-faith-black-back.jpg",
+          "link": "https://buy.stripe.com/eVq4gz2XxeGX8LpaaQ6EU0K"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "by-grace-through-faith-coffee-front.jpg",
+          "back": "by-grace-through-faith-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRmeVdfKj42j3r5gze6EU0L"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "by-grace-through-faith-cream-front.jpg",
+          "back": "by-grace-through-faith-cream-back.jpg",
+          "link": "https://buy.stripe.com/eVq00j1TteGXbXBciY6EU0M"
+        }
+      ]
+    },
+    {
+      "slug": "chest-cross-front-only",
+      "name": "Chest Cross Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.",
+      "reference": "Galatians 6:14",
+      "collection": "Chest Cross Collection",
+      "collection_note": "From Galatians 6:14",
+      "card_side": "front",
+      "order": 12,
+      "added": "2026-11-14",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "chest-cross-front-only-black-front.jpg",
+          "back": "chest-cross-front-only-black-back.jpg",
+          "link": "https://buy.stripe.com/fZu00japZbuL4v9er66EU0H"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "chest-cross-front-only-coffee-front.jpg",
+          "back": "chest-cross-front-only-coffee-back.jpg",
+          "link": "https://buy.stripe.com/7sY6oHbu3gP5aTx82I6EU0I"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "chest-cross-front-only-cream-front.jpg",
+          "back": "chest-cross-front-only-cream-back.jpg",
+          "link": "https://buy.stripe.com/cNi4gz0PpdCT4v92Io6EU0J"
+        }
+      ]
+    },
+    {
+      "slug": "wonderful-hoodie",
+      "name": "Wonderful Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "reference": "Isaiah 9:6",
+      "collection": "Wonderful Collection",
+      "collection_note": "From Isaiah 9:6",
+      "card_side": "back",
+      "order": 13,
+      "added": "2026-12-06",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "wonderful-hoodie-black-front.jpg",
+          "back": "wonderful-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/dRmeVd8hRaqH0eT1Ek6EU1o",
+          "link_70": true
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "wonderful-hoodie-coffee-front.jpg",
+          "back": "wonderful-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/28E7sLeGfbuL3r5dn26EU1p",
+          "link_70": true
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "wonderful-hoodie-navy-front.jpg",
+          "back": "wonderful-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/bJe7sL9lVaqH3r55UA6EU1q",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "glory-in-the-highest-hoodie",
+      "name": "Glory in the Highest Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "Glory to God in the highest, and on earth peace, good will toward men.",
+      "reference": "Luke 2:14",
+      "collection": "Glory in the Highest Collection",
+      "collection_note": "From Luke 2:14",
+      "card_side": "back",
+      "order": 14,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "glory-in-the-highest-hoodie-black-front.jpg",
+          "back": "glory-in-the-highest-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/5kQcN569JeGX4v9ciY6EU1r",
+          "link_70": true
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "glory-in-the-highest-hoodie-navy-front.jpg",
+          "back": "glory-in-the-highest-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/eVq9AT7dN6ar0eT82I6EU1s",
+          "link_70": true
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "glory-in-the-highest-hoodie-cream-front.jpg",
+          "back": "glory-in-the-highest-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/5kQ4gzdCbgP57Hl82I6EU1t",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "the-light-shines",
+      "name": "The Light Shines Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "The light shines in the darkness, and the darkness hasn’t overcome it.",
+      "reference": "John 1:5",
+      "collection": "The Light Shines Collection",
+      "collection_note": "From John 1:5",
+      "card_side": "back",
+      "order": 15,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "the-light-shines-black-front.jpg",
+          "back": "the-light-shines-black-back.jpg",
+          "link": "https://buy.stripe.com/6oUbJ1dCb6ar9Pter66EU0W"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "the-light-shines-coffee-front.jpg",
+          "back": "the-light-shines-coffee-back.jpg",
+          "link": "https://buy.stripe.com/eVqaEX2XxbuL3r53Ms6EU0X"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "the-light-shines-grey-front.jpg",
+          "back": "the-light-shines-grey-back.jpg",
+          "link": "https://buy.stripe.com/00w4gzfKj56n0eT6YE6EU0Y"
+        }
+      ]
+    },
+    {
+      "slug": "new-creation",
+      "name": "New Creation Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+      "reference": "2 Corinthians 5:17",
+      "collection": "New Creation Collection",
+      "collection_note": "From 2 Corinthians 5:17",
+      "card_side": "back",
+      "order": 16,
+      "added": "2026-12-07",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "new-creation-black-front.jpg",
+          "back": "new-creation-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa5kD7dNgP52n182I6EU0Z"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "new-creation-cream-front.jpg",
+          "back": "new-creation-cream-back.jpg",
+          "link": "https://buy.stripe.com/eVq3cvgOn6are5JaaQ6EU10"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "new-creation-navy-front.jpg",
+          "back": "new-creation-navy-back.jpg",
+          "link": "https://buy.stripe.com/bJe8wPcy7dCT6DhciY6EU11"
+        }
+      ]
+    },
+    {
+      "slug": "a-savior-hoodie",
+      "name": "A Savior Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+      "reference": "Luke 2:11",
+      "collection": "A Savior Collection",
+      "collection_note": "From Luke 2:11",
+      "card_side": "back",
+      "order": 17,
+      "added": "2026-12-08",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "a-savior-hoodie-black-front.jpg",
+          "back": "a-savior-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/28E4gz7dN56n7Hl5UA6EU1u",
+          "link_70": true
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "a-savior-hoodie-coffee-front.jpg",
+          "back": "a-savior-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/3cIdR941B6ar4v9dn26EU1v",
+          "link_70": true
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "a-savior-hoodie-cream-front.jpg",
+          "back": "a-savior-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/bJe3cv2Xx0Q70eTer66EU1w",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "new-every-morning",
+      "name": "New Every Morning Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "They are new every morning: great is thy faithfulness.",
+      "reference": "Lamentations 3:23",
+      "collection": "New Every Morning Collection",
+      "collection_note": "From Lamentations 3:23",
+      "card_side": "back",
+      "order": 18,
+      "added": "2026-12-08",
+      "colors": [
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "new-every-morning-cream-front.jpg",
+          "back": "new-every-morning-cream-back.jpg",
+          "link": "https://buy.stripe.com/fZucN5fKj1Ub7Hl4Qw6EU0Q"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "new-every-morning-coffee-front.jpg",
+          "back": "new-every-morning-coffee-back.jpg",
+          "link": "https://buy.stripe.com/dRm7sLgOnbuLaTx6YE6EU0R"
+        },
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "new-every-morning-black-front.jpg",
+          "back": "new-every-morning-black-back.jpg",
+          "link": "https://buy.stripe.com/6oU4gzcy79mD9Pt4Qw6EU0S"
+        }
+      ]
+    },
+    {
+      "slug": "arise-shine-hoodie",
+      "name": "Arise, Shine Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+      "reference": "Isaiah 60:1",
+      "collection": "Arise, Shine Collection",
+      "collection_note": "From Isaiah 60:1",
+      "card_side": "back",
+      "order": 19,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "arise-shine-hoodie-black-front.jpg",
+          "back": "arise-shine-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/5kQ14n0PpdCT3r52Io6EU1x",
+          "link_70": true
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "arise-shine-hoodie-coffee-front.jpg",
+          "back": "arise-shine-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/aFa8wP8hReGX7Hl5UA6EU1y",
+          "link_70": true
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "arise-shine-hoodie-cream-front.jpg",
+          "back": "arise-shine-hoodie-cream-back.jpg",
+          "link": "https://buy.stripe.com/cNi5kD55FaqHgdRfva6EU1z",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "nothing-impossible",
+      "name": "Nothing Impossible Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "For with God nothing shall be impossible.",
+      "reference": "Luke 1:37",
+      "collection": "Nothing Impossible Collection",
+      "collection_note": "From Luke 1:37",
+      "card_side": "back",
+      "order": 20,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "nothing-impossible-black-front.jpg",
+          "back": "nothing-impossible-black-back.jpg",
+          "link": "https://buy.stripe.com/14A6oH55FfL14v93Ms6EU0B"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "nothing-impossible-cream-front.jpg",
+          "back": "nothing-impossible-cream-back.jpg",
+          "link": "https://buy.stripe.com/8x214n7dN2Yfe5Jdn26EU0C"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "nothing-impossible-navy-front.jpg",
+          "back": "nothing-impossible-navy-back.jpg",
+          "link": "https://buy.stripe.com/14A9AT9lVdCT0eTciY6EU0D"
+        }
+      ]
+    },
+    {
+      "slug": "be-strong-and-courageous-hoodie",
+      "name": "Be Strong and Courageous Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”",
+      "reference": "Joshua 1:9",
+      "collection": "Be Strong and Courageous Collection",
+      "collection_note": "From Joshua 1:9",
+      "card_side": "back",
+      "order": 21,
+      "added": "2026-12-09",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "be-strong-and-courageous-hoodie-black-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/4gM9AT2Xx7ev6Dh1Ek6EU1A",
+          "link_70": true
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "be-strong-and-courageous-hoodie-grey-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/9B65kD1Tt0Q7aTx2Io6EU1B",
+          "link_70": true
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "be-strong-and-courageous-hoodie-navy-front.jpg",
+          "back": "be-strong-and-courageous-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/eVqdR969J6araTx4Qw6EU1C",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "light-of-the-world",
+      "name": "Light of the World Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+      "reference": "John 8:12",
+      "collection": "Light of the World Collection",
+      "collection_note": "From John 8:12",
+      "card_side": "back",
+      "order": 22,
+      "added": "2026-12-11",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "light-of-the-world-black-front.jpg",
+          "back": "light-of-the-world-black-back.jpg",
+          "link": "https://buy.stripe.com/6oU9AT7dNgP50eT2Io6EU1e"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "light-of-the-world-grey-front.jpg",
+          "back": "light-of-the-world-grey-back.jpg",
+          "link": "https://buy.stripe.com/aFa8wPapZfL1aTxbeU6EU1f"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "light-of-the-world-cream-front.jpg",
+          "back": "light-of-the-world-cream-back.jpg",
+          "link": "https://buy.stripe.com/28E28rbu38iz2n13Ms6EU1g"
+        }
+      ]
+    },
+    {
+      "slug": "press-toward-the-mark-hoodie",
+      "name": "Press Toward the Mark Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "I press toward the mark for the prize of the high calling of God in Christ Jesus.",
+      "reference": "Philippians 3:14",
+      "collection": "Press Toward the Mark Collection",
+      "collection_note": "From Philippians 3:14",
+      "card_side": "back",
+      "order": 23,
+      "added": "2026-12-11",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "press-toward-the-mark-hoodie-black-front.jpg",
+          "back": "press-toward-the-mark-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/cNi3cv8hRcyPd1Ffva6EU1D",
+          "link_70": true
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "press-toward-the-mark-hoodie-grey-front.jpg",
+          "back": "press-toward-the-mark-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/5kQ28r0Pp6arbXBaaQ6EU1E",
+          "link_70": true
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "press-toward-the-mark-hoodie-coffee-front.jpg",
+          "back": "press-toward-the-mark-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/5kQcN555FeGXgdRaaQ6EU1F",
+          "link_70": true
+        }
+      ]
+    },
+    {
+      "slug": "all-things-new-hoodie",
+      "name": "All Things New Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "And he that sat upon the throne said, Behold, I make all things new. And he said unto me, Write: for these words are true and faithful.",
+      "reference": "Revelation 21:5",
+      "collection": "All Things New Collection",
+      "collection_note": "From Revelation 21:5",
+      "card_side": "back",
+      "order": 24,
+      "added": "2026-12-13",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "all-things-new-hoodie-black-front.jpg",
+          "back": "all-things-new-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/7sY9ATeGfaqH7Hl2Io6EU1J"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "all-things-new-hoodie-grey-front.jpg",
+          "back": "all-things-new-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/6oUdR9gOn56nd1F1Ek6EU1K"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "all-things-new-hoodie-navy-front.jpg",
+          "back": "all-things-new-hoodie-navy-back.jpg",
+          "link": "https://buy.stripe.com/8x24gz55F2Yf8Lp96M6EU1L"
+        }
+      ]
+    }
   ],
-  "goal": 100
- },
- "products": [
-  {
-   "slug": "psalm-tee",
-   "name": "Psalm 23:4 Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
-   "reference": "Psalm 23:4",
-   "collection": "The Shepherd Collection",
-   "collection_note": "Drop one, from Psalm 23:4",
-   "card_side": "back",
-   "order": 1,
-   "added": "",
-   "colors": [
+  "featured": "chosen-flagship",
+  "bundles": [
     {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "psalm-tee-black-front.jpg",
-     "back": "psalm-tee-black-back.jpg",
-     "link": "https://buy.stripe.com/4gM8wPgOngP5e5JciY6EU06"
+      "slug": "two-tees",
+      "name": "Two Tees",
+      "price": 85,
+      "items": [
+        "tee",
+        "tee"
+      ],
+      "link": "https://buy.stripe.com/cNi4gz9lV0Q76Dh1Ek6EU1G"
     },
     {
-     "name": "White",
-     "swatch": "#f7f4ee",
-     "front": "psalm-tee-white-front.jpg",
-     "back": "psalm-tee-white-back.jpg",
-     "link": "https://buy.stripe.com/9B63cv55F6ar3r50Ag6EU07"
+      "slug": "tee-hoodie",
+      "name": "Tee + Hoodie",
+      "price": 105,
+      "items": [
+        "tee",
+        "hoodie"
+      ],
+      "link": "https://buy.stripe.com/4gMeVd7dNgP5bXB1Ek6EU1H"
     },
     {
-     "name": "Navy",
-     "swatch": "#1b2a4a",
-     "front": "psalm-tee-navy-front.jpg",
-     "back": "psalm-tee-navy-back.jpg",
-     "link": "https://buy.stripe.com/cNifZhbu3eGX8Lp2Io6EU08"
-    },
-    {
-     "name": "Apricot",
-     "swatch": "#e3a873",
-     "front": "psalm-tee-apricot-front.jpg",
-     "back": "psalm-tee-apricot-back.jpg",
-     "link": "https://buy.stripe.com/14AaEXapZfL13r52Io6EU09"
+      "slug": "two-hoodies",
+      "name": "Two Hoodies",
+      "price": 130,
+      "items": [
+        "hoodie",
+        "hoodie"
+      ],
+      "link": "https://buy.stripe.com/dRmeVdapZ9mD2n12Io6EU1I"
     }
-   ]
-  },
-  {
-   "slug": "psalm-hoodie",
-   "name": "Psalm 23:4 Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me.",
-   "reference": "Psalm 23:4",
-   "collection": "The Shepherd Collection",
-   "collection_note": "Drop one, from Psalm 23:4",
-   "card_side": "back",
-   "order": 2,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "psalm-hoodie-black-front.jpg",
-     "back": "psalm-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/5kQ00j8hRgP53r596M6EU1k",
-     "link_70": true
-    },
-    {
-     "name": "White",
-     "swatch": "#f7f4ee",
-     "front": "psalm-hoodie-white-front.jpg",
-     "back": "psalm-hoodie-white-back.jpg",
-     "link": "https://buy.stripe.com/5kQ6oHgOn6ar0eT96M6EU1l",
-     "link_70": true
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#4a3728",
-     "front": "psalm-hoodie-coffee-front.jpg",
-     "back": "psalm-hoodie-coffee-back.jpg",
-     "link": "https://buy.stripe.com/14AcN569J2Yf0eT1Ek6EU1m",
-     "link_70": true
-    },
-    {
-     "name": "Jeans Blue",
-     "swatch": "#3b5a80",
-     "front": "psalm-hoodie-blue-front.jpg",
-     "back": "psalm-hoodie-blue-back.jpg",
-     "link": "https://buy.stripe.com/4gM28rcy7buL9Pt4Qw6EU1n",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "fom-tee",
-   "name": "Fishers of Men Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Follow me, and I will make you fishers of men.",
-   "reference": "Matthew 4:19",
-   "collection": "Fishers of Men Collection",
-   "collection_note": "Drop two, from Matthew 4:19",
-   "card_side": "back",
-   "order": 3,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "fom-tee-black-front.jpg",
-     "back": "fom-tee-black-back.jpg",
-     "link": "https://buy.stripe.com/00wfZh2Xx2Yf8LpaaQ6EU0e"
-    },
-    {
-     "name": "White",
-     "swatch": "#f7f4ee",
-     "front": "fom-tee-white-front.jpg",
-     "back": "fom-tee-white-back.jpg",
-     "link": "https://buy.stripe.com/14A14n7dNbuL8Lp4Qw6EU0f"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#1b2a4a",
-     "front": "fom-tee-navy-front.jpg",
-     "back": "fom-tee-navy-back.jpg",
-     "link": "https://buy.stripe.com/4gMeVd9lVcyP6Dh6YE6EU0g"
-    },
-    {
-     "name": "Sky Blue",
-     "swatch": "#7ec8e3",
-     "front": "fom-tee-blue-front.jpg",
-     "back": "fom-tee-blue-back.jpg",
-     "link": "https://buy.stripe.com/eVq6oHcy756n4v96YE6EU0h"
-    }
-   ]
-  },
-  {
-   "slug": "king-jesus",
-   "name": "King Jesus Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "For he must reign, till he hath put all enemies under his feet.",
-   "reference": "1 Corinthians 15:25",
-   "collection": "King Jesus Collection",
-   "collection_note": "From 1 Corinthians 15:25",
-   "card_side": "front",
-   "order": 4,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "king-jesus-black-front.jpg",
-     "back": "king-jesus-black-back.jpg",
-     "link": "https://buy.stripe.com/aFa4gzapZaqH0eT6YE6EU0i"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "king-jesus-grey-front.jpg",
-     "back": "king-jesus-grey-back.jpg",
-     "link": "https://buy.stripe.com/cNi28rgOn2Yf7HlaaQ6EU0j"
-    }
-   ]
-  },
-  {
-   "slug": "child-of-god",
-   "name": "Child of God Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God.",
-   "reference": "1 John 3:1",
-   "collection": "Child of God Collection",
-   "collection_note": "From 1 John 3:1",
-   "card_side": "back",
-   "order": 5,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "cog-black-front.jpg",
-     "back": "cog-black-back.jpg",
-     "link": "https://buy.stripe.com/bJe14nbu342jaTxdn26EU0q"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "cog-grey-front.jpg",
-     "back": "cog-grey-back.jpg",
-     "link": "https://buy.stripe.com/7sYaEXapZ0Q74v9fva6EU0r"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "cog-coffee-front.jpg",
-     "back": "cog-coffee-back.jpg",
-     "link": "https://buy.stripe.com/28EbJ1dCb2Yf1iX6YE6EU0t"
-    },
-    {
-     "name": "Pink",
-     "swatch": "#e6bec8",
-     "front": "cog-pink-front.jpg",
-     "back": "cog-pink-back.jpg",
-     "link": "https://buy.stripe.com/aFa4gz9lV9mD8Lper66EU0s"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "cog-navy-front.jpg",
-     "back": "cog-navy-back.jpg",
-     "link": "https://buy.stripe.com/dRmdR9fKjdCT7Hl4Qw6EU0u"
-    }
-   ]
-  },
-  {
-   "slug": "amatb",
-   "name": "Ask Me About The Bible Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.",
-   "reference": "Matthew 28:19",
-   "collection": "Ask Me About The Bible Collection",
-   "collection_note": "From Matthew 28:19",
-   "card_side": "back",
-   "order": 6,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "amatb-black-front.jpg",
-     "back": "amatb-black-back.jpg",
-     "link": "https://buy.stripe.com/8x2aEX55F0Q71iX82I6EU0l"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "amatb-grey-front.jpg",
-     "back": "amatb-grey-back.jpg",
-     "link": "https://buy.stripe.com/5kQfZhfKj7ev2n1gze6EU0m"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "amatb-coffee-front.jpg",
-     "back": "amatb-coffee-back.jpg",
-     "link": "https://buy.stripe.com/00wdR92XxeGXgdR4Qw6EU0o"
-    },
-    {
-     "name": "Pink",
-     "swatch": "#e6bec8",
-     "front": "amatb-pink-front.jpg",
-     "back": "amatb-pink-back.jpg",
-     "link": "https://buy.stripe.com/bJedR9bu30Q78Lper66EU0n"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "amatb-navy-front.jpg",
-     "back": "amatb-navy-back.jpg",
-     "link": "https://buy.stripe.com/aFacN5apZ1Ub9Pt82I6EU0p"
-    }
-   ]
-  },
-  {
-   "slug": "be-still",
-   "name": "Be Still Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Be still, and know that I am God",
-   "reference": "Psalm 46:10",
-   "collection": "Be Still Collection",
-   "collection_note": "From Psalm 46:10",
-   "card_side": "back",
-   "order": 7,
-   "added": "",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "be-still-black-front.jpg",
-     "back": "be-still-black-back.jpg",
-     "link": "https://buy.stripe.com/aFa7sLeGf0Q73r5fva6EU0v"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "be-still-coffee-front.jpg",
-     "back": "be-still-coffee-back.jpg",
-     "link": "https://buy.stripe.com/8x2aEX41BaqHe5JbeU6EU0w"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "be-still-cream-front.jpg",
-     "back": "be-still-cream-back.jpg",
-     "link": "https://buy.stripe.com/4gM4gzapZ9mD3r55UA6EU0x"
-    }
-   ]
-  },
-  {
-   "slug": "chosen-flagship",
-   "name": "CHOSEN Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "A chosen people",
-   "reference": "1 Peter 2:9",
-   "collection": "CHOSEN Collection",
-   "collection_note": "From 1 Peter 2:9",
-   "card_side": "back",
-   "order": 8,
-   "added": "2026-11-14",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "chosen-flagship-black-front.jpg",
-     "back": "chosen-flagship-black-back.jpg",
-     "link": "https://buy.stripe.com/4gM28r9lVfL10eT2Io6EU15"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "chosen-flagship-coffee-front.jpg",
-     "back": "chosen-flagship-coffee-back.jpg",
-     "link": "https://buy.stripe.com/4gM9AT9lVfL1d1F82I6EU16"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "chosen-flagship-cream-front.jpg",
-     "back": "chosen-flagship-cream-back.jpg",
-     "link": "https://buy.stripe.com/7sYeVd0Pp6arf9Nfva6EU17"
-    }
-   ]
-  },
-  {
-   "slug": "emmanuel",
-   "name": "Emmanuel Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
-   "reference": "Matthew 1:23",
-   "collection": "Emmanuel Collection",
-   "collection_note": "From Matthew 1:23",
-   "card_side": "back",
-   "order": 9,
-   "added": "2026-11-14",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "emmanuel-black-front.jpg",
-     "back": "emmanuel-black-back.jpg",
-     "link": "https://buy.stripe.com/14A14neGfaqH1iXbeU6EU18"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "emmanuel-coffee-front.jpg",
-     "back": "emmanuel-coffee-back.jpg",
-     "link": "https://buy.stripe.com/fZu00jfKj9mDaTx4Qw6EU19"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "emmanuel-navy-front.jpg",
-     "back": "emmanuel-navy-back.jpg",
-     "link": "https://buy.stripe.com/9B69AT9lVgP5f9N6YE6EU1a"
-    }
-   ]
-  },
-  {
-   "slug": "i-will-fear-no-evil",
-   "name": "I Will Fear No Evil Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
-   "reference": "Psalm 23:4",
-   "collection": "I Will Fear No Evil Collection",
-   "collection_note": "From Psalm 23:4",
-   "card_side": "back",
-   "order": 10,
-   "added": "2026-11-14",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "i-will-fear-no-evil-black-front.jpg",
-     "back": "i-will-fear-no-evil-black-back.jpg",
-     "link": "https://buy.stripe.com/fZu14neGf7ev6Dh4Qw6EU1b"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "i-will-fear-no-evil-coffee-front.jpg",
-     "back": "i-will-fear-no-evil-coffee-back.jpg",
-     "link": "https://buy.stripe.com/28E3cv69JfL1aTx5UA6EU1c"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "i-will-fear-no-evil-grey-front.jpg",
-     "back": "i-will-fear-no-evil-grey-back.jpg",
-     "link": "https://buy.stripe.com/5kQ00jbu39mD8Lp0Ag6EU1d"
-    }
-   ]
-  },
-  {
-   "slug": "by-grace-through-faith",
-   "name": "By Grace Through Faith Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "By grace through faith",
-   "reference": "Ephesians 2:8",
-   "collection": "By Grace Through Faith Collection",
-   "collection_note": "From Ephesians 2:8",
-   "card_side": "back",
-   "order": 11,
-   "added": "2026-11-14",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "by-grace-through-faith-black-front.jpg",
-     "back": "by-grace-through-faith-black-back.jpg",
-     "link": "https://buy.stripe.com/eVq4gz2XxeGX8LpaaQ6EU0K"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "by-grace-through-faith-coffee-front.jpg",
-     "back": "by-grace-through-faith-coffee-back.jpg",
-     "link": "https://buy.stripe.com/dRmeVdfKj42j3r5gze6EU0L"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "by-grace-through-faith-cream-front.jpg",
-     "back": "by-grace-through-faith-cream-back.jpg",
-     "link": "https://buy.stripe.com/eVq00j1TteGXbXBciY6EU0M"
-    }
-   ]
-  },
-  {
-   "slug": "chest-cross-front-only",
-   "name": "Chest Cross Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.",
-   "reference": "Galatians 6:14",
-   "collection": "Chest Cross Collection",
-   "collection_note": "From Galatians 6:14",
-   "card_side": "front",
-   "order": 12,
-   "added": "2026-11-14",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "chest-cross-front-only-black-front.jpg",
-     "back": "chest-cross-front-only-black-back.jpg",
-     "link": "https://buy.stripe.com/fZu00japZbuL4v9er66EU0H"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "chest-cross-front-only-coffee-front.jpg",
-     "back": "chest-cross-front-only-coffee-back.jpg",
-     "link": "https://buy.stripe.com/7sY6oHbu3gP5aTx82I6EU0I"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "chest-cross-front-only-cream-front.jpg",
-     "back": "chest-cross-front-only-cream-back.jpg",
-     "link": "https://buy.stripe.com/cNi4gz0PpdCT4v92Io6EU0J"
-    }
-   ]
-  },
-  {
-   "slug": "wonderful-hoodie",
-   "name": "Wonderful Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-   "reference": "Isaiah 9:6",
-   "collection": "Wonderful Collection",
-   "collection_note": "From Isaiah 9:6",
-   "card_side": "back",
-   "order": 13,
-   "added": "2026-12-06",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "wonderful-hoodie-black-front.jpg",
-     "back": "wonderful-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/dRmeVd8hRaqH0eT1Ek6EU1o",
-     "link_70": true
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "wonderful-hoodie-coffee-front.jpg",
-     "back": "wonderful-hoodie-coffee-back.jpg",
-     "link": "https://buy.stripe.com/28E7sLeGfbuL3r5dn26EU1p",
-     "link_70": true
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "wonderful-hoodie-navy-front.jpg",
-     "back": "wonderful-hoodie-navy-back.jpg",
-     "link": "https://buy.stripe.com/bJe7sL9lVaqH3r55UA6EU1q",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "glory-in-the-highest-hoodie",
-   "name": "Glory in the Highest Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "Glory to God in the highest, and on earth peace, good will toward men.",
-   "reference": "Luke 2:14",
-   "collection": "Glory in the Highest Collection",
-   "collection_note": "From Luke 2:14",
-   "card_side": "back",
-   "order": 14,
-   "added": "2026-12-07",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "glory-in-the-highest-hoodie-black-front.jpg",
-     "back": "glory-in-the-highest-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/5kQcN569JeGX4v9ciY6EU1r",
-     "link_70": true
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "glory-in-the-highest-hoodie-navy-front.jpg",
-     "back": "glory-in-the-highest-hoodie-navy-back.jpg",
-     "link": "https://buy.stripe.com/eVq9AT7dN6ar0eT82I6EU1s",
-     "link_70": true
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "glory-in-the-highest-hoodie-cream-front.jpg",
-     "back": "glory-in-the-highest-hoodie-cream-back.jpg",
-     "link": "https://buy.stripe.com/5kQ4gzdCbgP57Hl82I6EU1t",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "the-light-shines",
-   "name": "The Light Shines Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "The light shines in the darkness, and the darkness hasn’t overcome it.",
-   "reference": "John 1:5",
-   "collection": "The Light Shines Collection",
-   "collection_note": "From John 1:5",
-   "card_side": "back",
-   "order": 15,
-   "added": "2026-12-07",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "the-light-shines-black-front.jpg",
-     "back": "the-light-shines-black-back.jpg",
-     "link": "https://buy.stripe.com/6oUbJ1dCb6ar9Pter66EU0W"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "the-light-shines-coffee-front.jpg",
-     "back": "the-light-shines-coffee-back.jpg",
-     "link": "https://buy.stripe.com/eVqaEX2XxbuL3r53Ms6EU0X"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "the-light-shines-grey-front.jpg",
-     "back": "the-light-shines-grey-back.jpg",
-     "link": "https://buy.stripe.com/00w4gzfKj56n0eT6YE6EU0Y"
-    }
-   ]
-  },
-  {
-   "slug": "new-creation",
-   "name": "New Creation Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
-   "reference": "2 Corinthians 5:17",
-   "collection": "New Creation Collection",
-   "collection_note": "From 2 Corinthians 5:17",
-   "card_side": "back",
-   "order": 16,
-   "added": "2026-12-07",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "new-creation-black-front.jpg",
-     "back": "new-creation-black-back.jpg",
-     "link": "https://buy.stripe.com/aFa5kD7dNgP52n182I6EU0Z"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "new-creation-cream-front.jpg",
-     "back": "new-creation-cream-back.jpg",
-     "link": "https://buy.stripe.com/eVq3cvgOn6are5JaaQ6EU10"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "new-creation-navy-front.jpg",
-     "back": "new-creation-navy-back.jpg",
-     "link": "https://buy.stripe.com/bJe8wPcy7dCT6DhciY6EU11"
-    }
-   ]
-  },
-  {
-   "slug": "a-savior-hoodie",
-   "name": "A Savior Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
-   "reference": "Luke 2:11",
-   "collection": "A Savior Collection",
-   "collection_note": "From Luke 2:11",
-   "card_side": "back",
-   "order": 17,
-   "added": "2026-12-08",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "a-savior-hoodie-black-front.jpg",
-     "back": "a-savior-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/28E4gz7dN56n7Hl5UA6EU1u",
-     "link_70": true
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "a-savior-hoodie-coffee-front.jpg",
-     "back": "a-savior-hoodie-coffee-back.jpg",
-     "link": "https://buy.stripe.com/3cIdR941B6ar4v9dn26EU1v",
-     "link_70": true
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "a-savior-hoodie-cream-front.jpg",
-     "back": "a-savior-hoodie-cream-back.jpg",
-     "link": "https://buy.stripe.com/bJe3cv2Xx0Q70eTer66EU1w",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "new-every-morning",
-   "name": "New Every Morning Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "They are new every morning: great is thy faithfulness.",
-   "reference": "Lamentations 3:23",
-   "collection": "New Every Morning Collection",
-   "collection_note": "From Lamentations 3:23",
-   "card_side": "back",
-   "order": 18,
-   "added": "2026-12-08",
-   "colors": [
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "new-every-morning-cream-front.jpg",
-     "back": "new-every-morning-cream-back.jpg",
-     "link": "https://buy.stripe.com/fZucN5fKj1Ub7Hl4Qw6EU0Q"
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "new-every-morning-coffee-front.jpg",
-     "back": "new-every-morning-coffee-back.jpg",
-     "link": "https://buy.stripe.com/dRm7sLgOnbuLaTx6YE6EU0R"
-    },
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "new-every-morning-black-front.jpg",
-     "back": "new-every-morning-black-back.jpg",
-     "link": "https://buy.stripe.com/6oU4gzcy79mD9Pt4Qw6EU0S"
-    }
-   ]
-  },
-  {
-   "slug": "arise-shine-hoodie",
-   "name": "Arise, Shine Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
-   "reference": "Isaiah 60:1",
-   "collection": "Arise, Shine Collection",
-   "collection_note": "From Isaiah 60:1",
-   "card_side": "back",
-   "order": 19,
-   "added": "2026-12-09",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "arise-shine-hoodie-black-front.jpg",
-     "back": "arise-shine-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/5kQ14n0PpdCT3r52Io6EU1x",
-     "link_70": true
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "arise-shine-hoodie-coffee-front.jpg",
-     "back": "arise-shine-hoodie-coffee-back.jpg",
-     "link": "https://buy.stripe.com/aFa8wP8hReGX7Hl5UA6EU1y",
-     "link_70": true
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "arise-shine-hoodie-cream-front.jpg",
-     "back": "arise-shine-hoodie-cream-back.jpg",
-     "link": "https://buy.stripe.com/cNi5kD55FaqHgdRfva6EU1z",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "nothing-impossible",
-   "name": "Nothing Impossible Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "For with God nothing shall be impossible.",
-   "reference": "Luke 1:37",
-   "collection": "Nothing Impossible Collection",
-   "collection_note": "From Luke 1:37",
-   "card_side": "back",
-   "order": 20,
-   "added": "2026-12-09",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "nothing-impossible-black-front.jpg",
-     "back": "nothing-impossible-black-back.jpg",
-     "link": "https://buy.stripe.com/14A6oH55FfL14v93Ms6EU0B"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "nothing-impossible-cream-front.jpg",
-     "back": "nothing-impossible-cream-back.jpg",
-     "link": "https://buy.stripe.com/8x214n7dN2Yfe5Jdn26EU0C"
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "nothing-impossible-navy-front.jpg",
-     "back": "nothing-impossible-navy-back.jpg",
-     "link": "https://buy.stripe.com/14A9AT9lVdCT0eTciY6EU0D"
-    }
-   ]
-  },
-  {
-   "slug": "be-strong-and-courageous-hoodie",
-   "name": "Be Strong and Courageous Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”",
-   "reference": "Joshua 1:9",
-   "collection": "Be Strong and Courageous Collection",
-   "collection_note": "From Joshua 1:9",
-   "card_side": "back",
-   "order": 21,
-   "added": "2026-12-09",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "be-strong-and-courageous-hoodie-black-front.jpg",
-     "back": "be-strong-and-courageous-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/4gM9AT2Xx7ev6Dh1Ek6EU1A",
-     "link_70": true
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "be-strong-and-courageous-hoodie-grey-front.jpg",
-     "back": "be-strong-and-courageous-hoodie-grey-back.jpg",
-     "link": "https://buy.stripe.com/9B65kD1Tt0Q7aTx2Io6EU1B",
-     "link_70": true
-    },
-    {
-     "name": "Navy",
-     "swatch": "#333547",
-     "front": "be-strong-and-courageous-hoodie-navy-front.jpg",
-     "back": "be-strong-and-courageous-hoodie-navy-back.jpg",
-     "link": "https://buy.stripe.com/eVqdR969J6araTx4Qw6EU1C",
-     "link_70": true
-    }
-   ]
-  },
-  {
-   "slug": "light-of-the-world",
-   "name": "Light of the World Tee",
-   "type": "tee",
-   "price": 45,
-   "verse": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
-   "reference": "John 8:12",
-   "collection": "Light of the World Collection",
-   "collection_note": "From John 8:12",
-   "card_side": "back",
-   "order": 22,
-   "added": "2026-12-11",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "light-of-the-world-black-front.jpg",
-     "back": "light-of-the-world-black-back.jpg",
-     "link": "https://buy.stripe.com/6oU9AT7dNgP50eT2Io6EU1e"
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "light-of-the-world-grey-front.jpg",
-     "back": "light-of-the-world-grey-back.jpg",
-     "link": "https://buy.stripe.com/aFa8wPapZfL1aTxbeU6EU1f"
-    },
-    {
-     "name": "Cream",
-     "swatch": "#e8decb",
-     "front": "light-of-the-world-cream-front.jpg",
-     "back": "light-of-the-world-cream-back.jpg",
-     "link": "https://buy.stripe.com/28E28rbu38iz2n13Ms6EU1g"
-    }
-   ]
-  },
-  {
-   "slug": "press-toward-the-mark-hoodie",
-   "name": "Press Toward the Mark Hoodie",
-   "type": "hoodie",
-   "price": 70,
-   "verse": "I press toward the mark for the prize of the high calling of God in Christ Jesus.",
-   "reference": "Philippians 3:14",
-   "collection": "Press Toward the Mark Collection",
-   "collection_note": "From Philippians 3:14",
-   "card_side": "back",
-   "order": 23,
-   "added": "2026-12-11",
-   "colors": [
-    {
-     "name": "Black",
-     "swatch": "#1c1c1c",
-     "front": "press-toward-the-mark-hoodie-black-front.jpg",
-     "back": "press-toward-the-mark-hoodie-black-back.jpg",
-     "link": "https://buy.stripe.com/cNi3cv8hRcyPd1Ffva6EU1D",
-     "link_70": true
-    },
-    {
-     "name": "Grey",
-     "swatch": "#54555a",
-     "front": "press-toward-the-mark-hoodie-grey-front.jpg",
-     "back": "press-toward-the-mark-hoodie-grey-back.jpg",
-     "link": "https://buy.stripe.com/5kQ28r0Pp6arbXBaaQ6EU1E",
-     "link_70": true
-    },
-    {
-     "name": "Coffee",
-     "swatch": "#5c4435",
-     "front": "press-toward-the-mark-hoodie-coffee-front.jpg",
-     "back": "press-toward-the-mark-hoodie-coffee-back.jpg",
-     "link": "https://buy.stripe.com/5kQcN555FeGXgdRaaQ6EU1F",
-     "link_70": true
-    }
-   ]
-  }
- ],
- "featured": "chosen-flagship",
- "bundles": [
-  {
-   "slug": "two-tees",
-   "name": "Two Tees",
-   "price": 85,
-   "items": [
-    "tee",
-    "tee"
-   ],
-   "link": "https://buy.stripe.com/cNi4gz9lV0Q76Dh1Ek6EU1G"
-  },
-  {
-   "slug": "tee-hoodie",
-   "name": "Tee + Hoodie",
-   "price": 105,
-   "items": [
-    "tee",
-    "hoodie"
-   ],
-   "link": "https://buy.stripe.com/4gMeVd7dNgP5bXB1Ek6EU1H"
-  },
-  {
-   "slug": "two-hoodies",
-   "name": "Two Hoodies",
-   "price": 130,
-   "items": [
-    "hoodie",
-    "hoodie"
-   ],
-   "link": "https://buy.stripe.com/dRmeVdapZ9mD2n12Io6EU1I"
-  }
- ]
+  ]
 }
