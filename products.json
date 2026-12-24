@@ -1146,6 +1146,42 @@
           "link": "https://buy.stripe.com/28E14n8hRgP5f9N96M6EU20"
         }
       ]
+    },
+    {
+      "slug": "not-ashamed-hoodie",
+      "name": "Not Ashamed Hoodie",
+      "type": "hoodie",
+      "price": 70,
+      "verse": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+      "reference": "Romans 1:16",
+      "collection": "Not Ashamed Collection",
+      "collection_note": "From Romans 1:16",
+      "card_side": "back",
+      "order": 30,
+      "added": "2026-12-17",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "not-ashamed-hoodie-black-front.jpg",
+          "back": "not-ashamed-hoodie-black-back.jpg",
+          "link": "https://buy.stripe.com/aFa00jeGf7ev3r5aaQ6EU21"
+        },
+        {
+          "name": "Coffee",
+          "swatch": "#5c4435",
+          "front": "not-ashamed-hoodie-coffee-front.jpg",
+          "back": "not-ashamed-hoodie-coffee-back.jpg",
+          "link": "https://buy.stripe.com/9B6dR9dCb6ar7Hldn26EU22"
+        },
+        {
+          "name": "Grey",
+          "swatch": "#54555a",
+          "front": "not-ashamed-hoodie-grey-front.jpg",
+          "back": "not-ashamed-hoodie-grey-back.jpg",
+          "link": "https://buy.stripe.com/28E9AT9lVcyP8Lpfva6EU23"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
