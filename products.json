@@ -1038,6 +1038,42 @@
           "link": "https://buy.stripe.com/6oU6oHgOndCTd1F1Ek6EU1R"
         }
       ]
+    },
+    {
+      "slug": "forgetting-what-s-behind",
+      "name": "Forgetting What's Behind Tee",
+      "type": "tee",
+      "price": 45,
+      "verse": "Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before,",
+      "reference": "Philippians 3:13",
+      "collection": "Forgetting What's Behind Collection",
+      "collection_note": "From Philippians 3:13",
+      "card_side": "back",
+      "order": 27,
+      "added": "2026-12-19",
+      "colors": [
+        {
+          "name": "Black",
+          "swatch": "#1c1c1c",
+          "front": "forgetting-what-s-behind-black-front.jpg",
+          "back": "forgetting-what-s-behind-black-back.jpg",
+          "link": "https://buy.stripe.com/fZufZhdCbgP52n14Qw6EU1S"
+        },
+        {
+          "name": "Cream",
+          "swatch": "#e8decb",
+          "front": "forgetting-what-s-behind-cream-front.jpg",
+          "back": "forgetting-what-s-behind-cream-back.jpg",
+          "link": "https://buy.stripe.com/dRm8wPapZaqH2n1er66EU1T"
+        },
+        {
+          "name": "Navy",
+          "swatch": "#333547",
+          "front": "forgetting-what-s-behind-navy-front.jpg",
+          "back": "forgetting-what-s-behind-navy-back.jpg",
+          "link": "https://buy.stripe.com/8x28wPcy7dCT1iXbeU6EU1U"
+        }
+      ]
     }
   ],
   "featured": "chosen-flagship",
