@@ -80,7 +80,8 @@
           "back": "psalm-tee-apricot-back.jpg",
           "link": "https://buy.stripe.com/14AaEXapZfL13r52Io6EU09"
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "psalm-hoodie",
@@ -127,7 +128,8 @@
           "link": "https://buy.stripe.com/4gM28rcy7buL9Pt4Qw6EU1n",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "fom-tee",
@@ -170,7 +172,8 @@
           "back": "fom-tee-blue-back.jpg",
           "link": "https://buy.stripe.com/eVq6oHcy756n4v96YE6EU0h"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "king-jesus",
@@ -199,7 +202,8 @@
           "back": "king-jesus-grey-back.jpg",
           "link": "https://buy.stripe.com/cNi28rgOn2Yf7HlaaQ6EU0j"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "child-of-god",
@@ -249,7 +253,8 @@
           "back": "cog-navy-back.jpg",
           "link": "https://buy.stripe.com/dRmdR9fKjdCT7Hl4Qw6EU0u"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "amatb",
@@ -299,7 +304,8 @@
           "back": "amatb-navy-back.jpg",
           "link": "https://buy.stripe.com/aFacN5apZ1Ub9Pt82I6EU0p"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "be-still",
@@ -335,7 +341,8 @@
           "back": "be-still-cream-back.jpg",
           "link": "https://buy.stripe.com/4gM4gzapZ9mD3r55UA6EU0x"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "chosen-flagship",
@@ -371,7 +378,8 @@
           "back": "chosen-flagship-cream-back.jpg",
           "link": "https://buy.stripe.com/7sYeVd0Pp6arf9Nfva6EU17"
         }
-      ]
+      ],
+      "translation": "BSB"
     },
     {
       "slug": "emmanuel",
@@ -407,7 +415,8 @@
           "back": "emmanuel-navy-back.jpg",
           "link": "https://buy.stripe.com/9B69AT9lVgP5f9N6YE6EU1a"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "i-will-fear-no-evil",
@@ -443,7 +452,8 @@
           "back": "i-will-fear-no-evil-grey-back.jpg",
           "link": "https://buy.stripe.com/5kQ00jbu39mD8Lp0Ag6EU1d"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "by-grace-through-faith",
@@ -515,7 +525,8 @@
           "back": "chest-cross-front-only-cream-back.jpg",
           "link": "https://buy.stripe.com/cNi4gz0PpdCT4v92Io6EU0J"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "wonderful-hoodie",
@@ -554,7 +565,8 @@
           "link": "https://buy.stripe.com/bJe7sL9lVaqH3r55UA6EU1q",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "glory-in-the-highest-hoodie",
@@ -593,7 +605,8 @@
           "link": "https://buy.stripe.com/5kQ4gzdCbgP57Hl82I6EU1t",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "the-light-shines",
@@ -629,7 +642,8 @@
           "back": "the-light-shines-grey-back.jpg",
           "link": "https://buy.stripe.com/00w4gzfKj56n0eT6YE6EU0Y"
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "new-creation",
@@ -665,7 +679,8 @@
           "back": "new-creation-navy-back.jpg",
           "link": "https://buy.stripe.com/bJe8wPcy7dCT6DhciY6EU11"
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "a-savior-hoodie",
@@ -704,7 +719,8 @@
           "link": "https://buy.stripe.com/bJe3cv2Xx0Q70eTer66EU1w",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "new-every-morning",
@@ -740,7 +756,8 @@
           "back": "new-every-morning-black-back.jpg",
           "link": "https://buy.stripe.com/6oU4gzcy79mD9Pt4Qw6EU0S"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "arise-shine-hoodie",
@@ -779,7 +796,8 @@
           "link": "https://buy.stripe.com/cNi5kD55FaqHgdRfva6EU1z",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "nothing-impossible",
@@ -815,14 +833,15 @@
           "back": "nothing-impossible-navy-back.jpg",
           "link": "https://buy.stripe.com/14A9AT9lVdCT0eTciY6EU0D"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "be-strong-and-courageous-hoodie",
       "name": "Be Strong and Courageous Hoodie",
       "type": "hoodie",
       "price": 70,
-      "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.”",
+      "verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for Yahweh your God is with you wherever you go.",
       "reference": "Joshua 1:9",
       "collection": "Be Strong and Courageous Collection",
       "collection_note": "From Joshua 1:9",
@@ -854,7 +873,8 @@
           "link": "https://buy.stripe.com/eVqdR969J6araTx4Qw6EU1C",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "WEB"
     },
     {
       "slug": "light-of-the-world",
@@ -890,7 +910,8 @@
           "back": "light-of-the-world-cream-back.jpg",
           "link": "https://buy.stripe.com/28E28rbu38iz2n13Ms6EU1g"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "press-toward-the-mark-hoodie",
@@ -929,7 +950,8 @@
           "link": "https://buy.stripe.com/5kQcN555FeGXgdRaaQ6EU1F",
           "link_70": true
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "all-things-new-hoodie",
@@ -965,7 +987,8 @@
           "back": "all-things-new-hoodie-navy-back.jpg",
           "link": "https://buy.stripe.com/8x24gz55F2Yf8Lp96M6EU1L"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "through-christ-hoodie",
@@ -1001,7 +1024,8 @@
           "back": "through-christ-hoodie-navy-back.jpg",
           "link": "https://buy.stripe.com/3cI6oHbu36ar1iX1Ek6EU1O"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "i-have-overcome",
@@ -1037,7 +1061,8 @@
           "back": "i-have-overcome-coffee-back.jpg",
           "link": "https://buy.stripe.com/6oU6oHgOndCTd1F1Ek6EU1R"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "forgetting-what-s-behind",
@@ -1073,7 +1098,8 @@
           "back": "forgetting-what-s-behind-navy-back.jpg",
           "link": "https://buy.stripe.com/8x28wPcy7dCT1iXbeU6EU1U"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "my-spirit-hath-rejoiced",
@@ -1109,7 +1135,8 @@
           "back": "my-spirit-hath-rejoiced-black-back.jpg",
           "link": "https://buy.stripe.com/3cI3cv8hRdCT1iXfva6EU1X"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "in-him-was-life-hoodie",
@@ -1145,7 +1172,8 @@
           "back": "in-him-was-life-hoodie-navy-back.jpg",
           "link": "https://buy.stripe.com/28E14n8hRgP5f9N96M6EU20"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "not-ashamed-hoodie",
@@ -1181,7 +1209,8 @@
           "back": "not-ashamed-hoodie-grey-back.jpg",
           "link": "https://buy.stripe.com/28E9AT9lVcyP8Lpfva6EU23"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "so-loved-the-world-hoodie",
@@ -1217,7 +1246,8 @@
           "back": "so-loved-the-world-hoodie-navy-back.jpg",
           "link": "https://buy.stripe.com/9B69AT41BbuLe5Jgze6EU26"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "kept-the-faith",
@@ -1253,7 +1283,8 @@
           "back": "kept-the-faith-coffee-back.jpg",
           "link": "https://buy.stripe.com/6oUbJ19lVgP51iXaaQ6EU29"
         }
-      ]
+      ],
+      "translation": "KJV"
     },
     {
       "slug": "perfect-peace-hoodie",
@@ -1289,7 +1320,8 @@
           "back": "perfect-peace-hoodie-black-back.jpg",
           "link": "https://buy.stripe.com/00w9ATeGfeGX9Pt0Ag6EU2c"
         }
-      ]
+      ],
+      "translation": "KJV"
     }
   ],
   "featured": "chosen-flagship",
